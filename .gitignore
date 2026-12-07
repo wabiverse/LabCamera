@@ -1,0 +1,10 @@
+.build/
+.swiftpm
+.DS_Store
+build/
+
+# The todo9 store stays local; the committed artifact is the db9script export beside
+# it, which is compact and diffs as paragraphs. Regenerate it with
+#   db9script export .todo.db9 blackboard.db9script --ergonomic
+.todo.db9
+.todo.db9-*

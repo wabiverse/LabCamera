@@ -1,0 +1,4 @@
+add_executable(LabCameraAnimationTests LabCameraAnimationTests.cpp)
+target_link_libraries(LabCameraAnimationTests PRIVATE Lab::LabCamera)
+
+add_test(NAME LabCameraAnimationTests COMMAND LabCameraAnimationTests)

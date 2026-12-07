@@ -1,0 +1,1766 @@
+# LabDb9 Database Export
+# Format: db9script 1.0
+
+--- triples
+samples todo.kind project
+samples todo.title "samples: fetched dependencies, two camera demos worth copying, and Navigator gone"
+t-samples-navigator-obsolete todo.kind task
+t-samples-navigator-obsolete todo.title "Navigator is the only thing the submodule trio exists for and is no longer the way to show this library, so the call needs writing down before anything is deleted"
+t-samples-navigator-obsolete todo.parent samples
+t-samples-navigator-obsolete todo.status done
+t-samples-navigator-obsolete todo.priority low
+t-samples-fetchcontent todo.kind task
+t-samples-fetchcontent todo.title "three dependencies arrive as ssh git submodules, so a person fetching LabCamera needs github credentials for code they never build; fetch them at pinned tags instead"
+t-samples-fetchcontent todo.parent samples
+t-samples-fetchcontent todo.status done
+t-samples-fetchcontent todo.priority medium
+t-samples-orbit-demo todo.kind task
+t-samples-orbit-demo todo.title "the library has no demo whose camera is worth copying, and the best camera in the family already exists in the LabGL tron showcase"
+t-samples-orbit-demo todo.parent samples
+t-samples-orbit-demo todo.status done
+t-samples-orbit-demo todo.priority medium
+t-samples-swiftui-gestures todo.kind task
+t-samples-swiftui-gestures todo.title "a SwiftUI sample with gestures driving LabCamera, so the interaction model is legible on the platform the library is most likely to ship on"
+t-samples-swiftui-gestures todo.parent samples
+t-samples-swiftui-gestures todo.status done
+t-samples-swiftui-gestures todo.priority medium
+t-samples-delete-navigator todo.kind task
+t-samples-delete-navigator todo.title "delete Navigator and the three submodule dependencies it is the only consumer of"
+t-samples-delete-navigator todo.parent samples
+t-samples-delete-navigator todo.status done
+t-samples-delete-navigator todo.priority low
+t-samples-delete-navigator todo.blocked-by t-samples-navigator-obsolete
+t-samples-delete-navigator todo.blocked-by t-samples-orbit-demo
+t-samples-umbrella todo.kind task
+t-samples-umbrella todo.title "the samples arc ends here: the order the five pieces go in, the one decision that reorders them, and the measurement that closes the graph"
+t-samples-umbrella todo.parent samples
+t-samples-umbrella todo.status done
+t-samples-umbrella todo.priority medium
+t-samples-umbrella todo.blocked-by t-samples-navigator-obsolete
+t-samples-umbrella todo.blocked-by t-samples-fetchcontent
+t-samples-umbrella todo.blocked-by t-samples-orbit-demo
+t-samples-umbrella todo.blocked-by t-samples-swiftui-gestures
+t-samples-umbrella todo.blocked-by t-samples-delete-navigator
+f-labcamera-ssh-submodules-break-a-consumer-that-never-builds fact.category reference
+f-labcamera-ssh-submodules-break-a-consumer-that-never-builds fact.created 1795474611
+f-labcamera-ssh-submodules-break-a-consumer-that-never-builds fact.usage 0
+f-labcamera-ssh-submodules-break-a-consumer-that-never-builds fact.about t-samples-fetchcontent
+f-the-db9-store-is-not-committed-the-committed-artifact-is-an fact.category workflow
+f-the-db9-store-is-not-committed-the-committed-artifact-is-an fact.created 1795475068
+f-the-db9-store-is-not-committed-the-committed-artifact-is-an fact.usage 0
+f-the-db9-store-is-not-committed-the-committed-artifact-is-an fact.about t-samples-umbrella
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.category rejection
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.created 1795483393
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.usage 0
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.about t-samples-fetchcontent
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.tag samples
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.tag navigator
+f-navigator-is-rejected-as-the-example-of-record-because-it fact.tag submodules
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.category solution
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.created 1795483749
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.usage 0
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.about t-samples-fetchcontent
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.tag submodules
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.tag cmake
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.tag fetchcontent
+f-labcamera-s-three-third-party-dependencies-are-now-lazy fact.tag imgui
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.category architecture
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.created 1795483749
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.usage 0
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.about t-samples-fetchcontent
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.tag cmake
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.tag imgui
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.tag export
+f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from fact.tag binding
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.category architecture
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.created 1795507022
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.usage 0
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.about t-samples-orbit-demo
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.tag samples
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.tag orbit
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.tag glfw
+f-the-first-camera-first-sample-lives-in-samples-orbit-not fact.tag surface
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.category solution
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.created 1795507022
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.usage 0
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.about t-samples-orbit-demo
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.tag orbit
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.tag interaction
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.tag dolly
+f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on fact.tag scale
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.category solution
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.created 1795508273
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.usage 0
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.about t-samples-delete-navigator
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.tag navigator
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.tag cmake
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.tag deletion
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.tag package-version
+f-navigator-is-deleted-examples-navigator-examples-itself-its fact.tag gamepad
+f-the-samples-arc-deleted-navigator-before-writing-the fact.category workflow
+f-the-samples-arc-deleted-navigator-before-writing-the fact.created 1795508273
+f-the-samples-arc-deleted-navigator-before-writing-the fact.usage 0
+f-the-samples-arc-deleted-navigator-before-writing-the fact.about t-samples-umbrella
+f-the-samples-arc-deleted-navigator-before-writing-the fact.tag samples
+f-the-samples-arc-deleted-navigator-before-writing-the fact.tag navigator
+f-the-samples-arc-deleted-navigator-before-writing-the fact.tag order
+f-the-samples-arc-deleted-navigator-before-writing-the fact.tag reversal
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.category architecture
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.created 1795508937
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.usage 0
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.about t-samples-swiftui-gestures
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.tag surface
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.tag swiftui
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.tag swiftpm
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.tag metal
+f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm fact.tag gestures
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.category solution
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.created 1795508937
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.usage 0
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.about t-samples-swiftui-gestures
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.tag swiftui
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.tag metal
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.tag measurement
+f-swiftui-sample-measured-2026-11-24-clean-recursive-clone fact.tag arcball
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.category workflow
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.created 1795508937
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.usage 0
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.about t-samples-umbrella
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.tag samples
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.tag navigator
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.tag arc
+f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the fact.tag closure
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.category solution
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.created 1795509372
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.usage 0
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.about t-samples-orbit-demo
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.tag orbit
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.tag glfw
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.tag retina
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.tag framebuffer
+f-samples-orbit-click-retargeting-popped-the-view-lower-right fact.tag hit-test
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.category solution
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.created 1795554865
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.usage 0
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.about t-samples-orbit-demo
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.tag orbit
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.tag interaction
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.tag pan
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.tag pulse
+f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap fact.tag gnomon
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.category architecture
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.created 1795555364
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.usage 0
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.about t-samples-orbit-demo
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.tag animation
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.tag interpolation
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.tag controller
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.tag tour
+f-labcamera-has-no-time-driven-camera-interpolation-the-only fact.tag design-gap
+library todo.kind project
+library todo.title "library: time-driven camera transitions and guided tours"
+t-lc-transition-controller todo.kind task
+t-lc-transition-controller todo.title "a time-driven transition controller so a camera can pan to a target over a duration instead of snapping"
+t-lc-transition-controller todo.parent library
+t-lc-transition-controller todo.status done
+t-lc-transition-controller todo.priority high
+t-lc-tour-controller todo.kind task
+t-lc-tour-controller todo.title "a sequencer that chains transitions into a camera guided tour"
+t-lc-tour-controller todo.parent library
+t-lc-tour-controller todo.status done
+t-lc-tour-controller todo.priority medium
+t-lc-tour-controller todo.blocked-by t-lc-transition-controller
+t-lc-transition-tests todo.kind task
+t-lc-transition-tests todo.title "headless tests for easing, slerp, retargeting and zero-duration transitions"
+t-lc-transition-tests todo.parent library
+t-lc-transition-tests todo.status done
+t-lc-transition-tests todo.priority medium
+t-lc-transition-tests todo.blocked-by t-lc-transition-controller
+t-lc-transition-c-api todo.kind task
+t-lc-transition-c-api todo.title "a C surface for transitions so Swift can use the same controller"
+t-lc-transition-c-api todo.parent library
+t-lc-transition-c-api todo.status done
+t-lc-transition-c-api todo.priority low
+t-lc-transition-c-api todo.blocked-by t-lc-transition-controller
+t-lc-animation-umbrella todo.kind task
+t-lc-animation-umbrella todo.title "the animation arc: what a transition is, how it composes with input, and what the tour adds"
+t-lc-animation-umbrella todo.parent library
+t-lc-animation-umbrella todo.status done
+t-lc-animation-umbrella todo.priority medium
+t-lc-animation-umbrella todo.blocked-by t-lc-transition-controller
+t-lc-animation-umbrella todo.blocked-by t-lc-tour-controller
+t-lc-animation-umbrella todo.blocked-by t-lc-transition-tests
+t-lc-animation-umbrella todo.blocked-by t-lc-transition-c-api
+t-lc-animation-umbrella todo.blocked-by t-lc-tour-tests
+t-lc-animation-umbrella todo.role colleague
+f-labcamera-now-has-lc-transitioncontroller-in fact.category solution
+f-labcamera-now-has-lc-transitioncontroller-in fact.created 1795555776
+f-labcamera-now-has-lc-transitioncontroller-in fact.usage 0
+f-labcamera-now-has-lc-transitioncontroller-in fact.about t-lc-transition-controller
+f-labcamera-now-has-lc-transitioncontroller-in fact.tag animation
+f-labcamera-now-has-lc-transitioncontroller-in fact.tag controller
+f-labcamera-now-has-lc-transitioncontroller-in fact.tag transition
+f-labcamera-now-has-lc-transitioncontroller-in fact.tag easing
+f-labcamera-now-has-lc-transitioncontroller-in fact.tag slerp
+t-lc-tour-tests todo.kind task
+t-lc-tour-tests todo.title "tests for tour sequencing: segment chaining, holds, loop and cancellation"
+t-lc-tour-tests todo.parent library
+t-lc-tour-tests todo.status done
+t-lc-tour-tests todo.priority medium
+t-lc-tour-tests todo.blocked-by t-lc-tour-controller
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.category solution
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.created 1795590370
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.usage 0
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.about t-lc-transition-tests
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.tag animation
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.tag transition
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.tag tests
+f-labcamera-s-transition-controller-has-a-permanent-headless fact.tag ctest
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.category solution
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.created 1795590972
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.usage 0
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.about t-lc-tour-controller
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.tag animation
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.tag tour
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.tag sequencer
+f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation fact.tag keyframe
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.category solution
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.created 1795592318
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.usage 0
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.about t-lc-transition-c-api
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.tag animation
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.tag transition
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.tag c-api
+f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc fact.tag swift
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.category solution
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.created 1795593182
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.usage 0
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.about t-samples-orbit-demo
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.tag orbit
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.tag tour
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.tag intro
+f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero fact.tag camera
+
+--- terms
+01412376f142833193e9b1969005bad8d039d828f38a2a1f8e9550b963e74522
+0332d86fe03bfb1a52f5530fd9ec961b2c35fec0e534545e550761d2b129a9e7
+040f46282015c93dc1756d2106d19c1c94b74fa1a26027b465b1f792fdd9a5c3
+07577efc7b620e4c84498cc10f1f35c0026f63a97dfe2801c2c2398fd19dc18c
+080834c4e1a55e45234e1206d884c5bda39a4f7e6dd2116794c79823f3f706ab
+097eb03e842b88a6b852ee3d585a1d29caeae791ea14ce93b83cc514c5ae8449
+0ccdfc6f2f7f662c2a1b34715ff6d2b1062e60316cd7fb3e055ab94f59905211
+0ed1410e64c36eabaa9a7cee864110bbe50551a49e3d69404221b76edf582e7f
+0f6184aaa02575fb3720bf0b98484ba82d871302668b0849ed1f202c260ad344
+1
+1037555006f686948aaa1697c44459037ed5b84c4efb112a673d548a13fd6359
+16d536274ce7e2b534a07bec51788e24999bb5e61f183ffd29b3715447181779
+1925697f7f6504cebabe667222b38bbaf2908d344f8a613b62cedf7a87e8b76c
+1c4ff2413bd82e00d2047ceed1a16e44f09c964609f3bdb8745de37d3eb7571c
+2
+23e4a039ed7b2dc3ed1c92bb76d134d6e14df1ef60d955b425e3a07cebabde5c
+2cd83e0f05a71e3feb7adb5094702224d6b56b99605bed3d1222f2fd729a29f7
+3
+351e6571761c01260b98bd629ce296cdee7dcf40c93a9e8bd1faca5f64eb2e79
+3904b9d5bef8c86f3ae1b5bae78ae84c4720e94bcdc16e080ee6084c504b1c27
+3da39b68c19daaa8f4525a1a2ddd57c707ed4a38e175c8a1c67fb24ccd0ca4a0
+3fca5eacf4670df3b7db2c3ce8ac09a11b539f9da40e911b6a7c71e68d18d501
+4
+4229ab1a18900083c57bf95550be7b96d70e937431bbce9eb3d59eb11390dd92
+4802ff1035c1a1431bc284b605d29cb69df2cf2592c3db5f85d6a4fbf8de0875
+49ba38810c5cf6040e0501462b3bdb358d2505857f81b6384b083f80dc360db9
+4ba9270c06a391b0847ac6c4e3e0f236da91dadc878b465d61dd2eadbf653b86
+4c47339d30116fdb198e3706bd3023b53fa4fc8a1b8ae1449e900eca5f3894c6
+4d130b8dc562f489fe38ed03daddc62137d1c8621d8ce995b41d0726abcb7241
+4fd75230eb932dc5523ac1bf1bb36cdcb77b20324070546bbf5ba1c61a8438d2
+5
+502d626ea7f6de1bcabe42ea3033203b2070bdeb9ebb1300053a61eddba0734b
+55e16bfcdce24c77b053cc5ddc48ff502e8a54db5f5441cebbb61ee704264e64
+5a4d57434bbf8cba916606233bc8bae8c1d262501cf93dd9b8667cf6cbdd5987
+5ea8abc24df805c69fdedda2c5348b2fce93e1e2ccc9e5d3947486e6ec13bb68
+6
+600283ebce99bc66af099fa6d32e9727ca32a8a2cfb40279d2be45d353e73d83
+606e58107b55df5b2edd90e9dd7eba92f25d6349fdcf1a0d0af14a4446328da1
+64d4cfa856b60a508890231d3441550e4a29821f63e95abe894613d3f9551f57
+64d4fa0888258c8b8e9c03affb4294ec21716beb44c5a9f84fe1c2bdd7522b20
+653ae875779486128170876fdb2b1a8f94e2a38a1f7a51cf52fc4a5211dceec4
+69e6c23dd91df00f7d86517d46d6f6ea4fa1017c3fbd43545ab1bcd2b12f498c
+7
+74fe8d9a774ea72773f155e1ed4fdee1bb19f4b361ba523f47478c7461fbffa9
+7726f59167534c7ba7754e5aab7d6b1bfb32ded30b43a468d71d922909456760
+784c179cca2b4a369855de45ef63ce56566e77ec8616ddf14fc5e113a660bc15
+7ebd1d0b0cfd567fc8cd51bb6d23a297f9bd36a913f56a80666a8636e045203f
+8
+856dc4c8149b55f649776bcb7031664c718e900d7b498fc727551ebe727ed17d
+865402a19b1a2082635dd4a90e544878708edc69754537935e831e91ff7442e9
+86dc39ddd97c0ac7625b3fce40981e52070d6e856ebe96540ecb2713be039bf1
+8d8b5c58b1c3c284ff9ac3893213976f4bf09fc10093efa2d988333a1b50169d
+8ead8f3bd83775cf9f0aac59738981908d974493f49f1445fc42dede10f3bf76
+8fb1f24ea54be9b7be9605dd9ccfe90b3c9f190860761d1c9cd9545ecd8c29c5
+8fe8d4da8e9aece3ba77187ab0612a255d1d87f135cd7a73f41f2405791a34de
+9795e9939bac58c82024c1b635d4a73d4a472598c2b573bcd817af636228d37f
+9958a1ec0009b688282ada9f23f3fc5ed50df4e4d18ab8ce0cb1a63420304b0f
+a046d339715f400fa3058f6b2be62e1607d16e0abd202de4ac51ae697a87ec64
+a45a27db3084a7e11a31933216a8f2d67ae5ab3420e73ed7a72d2b261dc4baa3
+a4ea5920eca973e902a9ad5fa832a21fc322f0eb34c9fff5c05ddfa86007ebf1
+a599eac6c7395c57bcb004f8b1e520e4866881848ed6481569d0bec5633710a9
+a6a15f374c7a52a043caceee23e7ae9318bfad09ac8991fdb0d4e3886c22785f
+a86a490568d37c5d2ed29743d042a97a61eba753c9081818117ca4ab34a25cef
+a994b978ff593ae3890f4513c9eb55f2d5cba3198e6d4a0d86fb7cf775282839
+aa74a22f830f235e15c9d510b3aafd1bbb603b2cd383894c38eb9794b5ae960b
+author
+b07e40da3b069490ea1c3c7b9147b6cdb082885ab3209b01f6d55e3e6db2e389
+b58f186f1ac0b16e04b3bbddc1dc050d5c197ebe7bcbfa33f0d47b9b7e002420
+b701356246c960d1270d3983ad2d2a9b2d94eb0cec01580ceb348ad427eb2792
+b7fb8bb24ee0751c015f6ad3c0f8138a2a7402d5a2b08bf896e2a65e20398dd4
+c4ff945e0dc5a04cf529ff6799ca63275cb960fc4b81628f3788d27dc568fc42
+c8cdbdedc070d22f8e78fc5bbd054bd53895334be79639ff34979da22378056f
+c9d2357bb41302c6a23713d1adea2dbd5db448a45391af383394827f17f733b4
+d33ef53e9aa07afe56b427bffc14b3dc9f7b97172103a3c8ad422e3e2a2f1142
+db5d7f9da65b17a263d0e9e47b56d419b06a9a88aaa48f75055499b956e93177
+db704c0621535414e91a62f36b6fe1239c5762452f838a9615780152984989ce
+e30bd0eb915a89edf985aa2b2608d0c6bc6fa3730ab17302de09d948d4b666fd
+ebeee0ef61e9b96fc81382e6fc124f9eaab58e7fb9d9e41d2592e065ff489e0d
+edcc6a1cbb54ac4b02dd4ef58c1e893c504390f6ad8ffd77b70967c436e6c592
+ef7ff9f6b3a3801210419f28ba834e448a680f3477fe3f44d6de51f759fc915f
+f0bd162041a7fc16e79e7cd6b976406365b6b03055d6e08d6c5719c773232348
+f9a6b244254f4ccce6f7d7ce140615a05e939ecb9f2a4985ecc680dc9e52ce48
+inceptor
+pending
+rope.head
+rope.nversions
+rope.v.0000000001
+rope.v.0000000002
+rope.v.0000000003
+rope.v.0000000004
+rope.v.0000000005
+rope.v.0000000006
+rope.v.0000000007
+rope.v.0000000008
+
+--- rope f-labcamera-has-no-time-driven-camera-interpolation-the-only
+LabCamera has no time-driven camera interpolation. The only smooth retarget in the tree is samples/orbit's local 500 ms quaternion slerp (panFrom/panTo, smoothstep); the SwiftUI sample has its own proportional zoom. The gap is a controller that captures the current pose, interpolates position with lerp and orientation with shortest-arc slerp toward targets over a host-supplied duration, with begin/end easing flags, advanced by host-supplied dt rather than a wall clock. A thin TourController can sequence those transitions or keyframes for a guided tour. Composition rule: input gestures preempt animations; the animation layer never owns input. Key fork: pose interpolation (exact for pan/tilt with a fixed eye) versus look-at recomputation (keeps a subject centered while the eye moves). Proposed names: lc::Pose, lc::Ease {Linear,In,Out,InOut}, lc::TransitionController, lc::TourController. Not implemented as of 2026-11-24.
+
+--- rope f-labcamera-now-has-lc-transitioncontroller-in
+LabCamera now has lc::TransitionController in LabCameraAnimation.h/.cpp: Pose, Ease {Linear,In,Out,InOut}, TransitionStatus {Active,Completed,Cancelled}, begin/update(dt)/finish/cancel/active/progress/from/to, and poseLookingAt. Position is lerped, orientation shortest-arc slerped, In/Out are quadratic half-curves and InOut is smoothstep; seconds<=0 snaps; begin captures the current pose so retargeting mid-flight starts from the current pose. The library never reads a clock. CMake and SwiftPM include it; samples/orbit replaced its local slerp with the controller and computes dt from glfwGetTime (clamped 0.1s). Headless check: linear midpoint 5.0 of 0..10, InOut quarter 1.5625, zero duration snaps, retarget from midpoint starts at 1.0 not 2.0, cancel holds position, finish lands on target, far-side quaternion takes the 5-degree short path. Permanent CTest target remains t-lc-transition-tests.
+
+--- rope f-labcamera-s-three-third-party-dependencies-are-now-lazy
+LabCamera's three third-party dependencies are now lazy FetchContent at pinned revisions: imgui v1.77 (tag, shallow), sokol d5e619093996c5e11336b507753ca297625a82ea and tinygizmo f6406e514b6c8bcf848ee7099f79c997559a077d (commits, full clone because a shallow clone cannot check out an arbitrary commit and neither repo has release tags). Declarations sit inside the option blocks that consume them so a consumer with LABCAMERA_IMGUI and LABCAMERA_EXAMPLES off populates nothing. Verified 2026-11-23: recursive clone and consumer FetchContent with GIT_SSH_COMMAND=/usr/bin/false, _deps holds only labcamera; Navigator builds with examples ON.
+
+--- rope f-labcamera-s-transition-controller-has-a-permanent-headless
+LabCamera's transition controller has a permanent headless test target: tests/LabCameraAnimationTests.cpp plus tests/CMakeLists.txt, enabled by LABCAMERA_TESTS=ON, linked to Lab::LabCamera and registered with CTest. It covers linear endpoints and completion, Linear/In/Out/InOut fractions, shortest-arc slerp via a far-side quaternion, zero and negative duration, non-positive dt, retarget-from-current-pose, cancel/finish, and poseLookingAt. Command: cmake -S . -B build -DLABCAMERA_TESTS=ON; cmake --build build; ctest --test-dir build --output-on-failure. Result 100% tests passed out of 1. Tour sequencing tests are split into t-lc-tour-tests, blocked by t-lc-tour-controller.
+
+--- rope f-labcamera-ssh-submodules-break-a-consumer-that-never-builds
+LabCamera ssh submodules break a consumer that never builds the examples, measured on 2026-11-23 from the LabGL side. .gitmodules declares examples/Navigator/third/imgui at git@github.com:ocornut/imgui.git, the same directory tree holding tinygizmo at git@github.com:meshula/tinygizmo.git and sokol at git@github.com:floooh/sokol.git. LabGL fetches LabCamera in cmake/labcamera.cmake with GIT_REPOSITORY https://codeberg.org/meshula/LabCamera.git, GIT_TAG dev, GIT_SHALLOW TRUE and both LABCAMERA_EXAMPLES and LABCAMERA_IMGUI OFF, so it compiles neither the example nor the ImGui binding; CMake FetchContent still recurses submodules, and that configure died with Cloning into .../labcamera-src/examples/Navigator/third/imgui followed by git@github.com: Permission denied (publickey) for all three, retried. The consuming machine holds an ssh identity for the forge it does use and none for github, and no ~/.ssh/config, so ssh offers only the default identity names. The workaround that got the build configured was -DFETCHCONTENT_SOURCE_DIR_LABCAMERA pointing at an existing checkout, which stops the fetch entirely; GIT_SUBMODULES "" on the consumer declaration is the narrower workaround and belongs to the consumer, not to this repository. Two facts make the conversion more than an example-local change: CMakeLists.txt:12 defaults LABCAMERA_IMGUI_PATH to examples/Navigator/third/imgui and CMakeLists.txt:37-47 builds the LabCameraImGui library target from cpp/LabCameraImgui.cpp against that path whenever LABCAMERA_IMGUI or LABCAMERA_EXAMPLES is set, so imgui is a dependency of a library product through a default path into a submodule of an example; and CMakeLists.txt:40 spells that source cpp/LabCameraImGui.cpp while the file on disk is cpp/LabCameraImgui.cpp, which survives only on a case-insensitive volume.
+
+--- rope f-labcameraanimationc-h-cpp-is-a-plain-c-wrapper-over-lc
+LabCameraAnimationC.h/.cpp is a plain-C wrapper over lc::TransitionController: opaque lc_transition with create/free, lc_ease, lc_transition_status values with a *status* infix because lc_transition_active is a function, begin/update/finish/cancel/active/progress, and lc_pose_looking_at. Null handles are safe; create uses new(nothrow). Added to LABCAMERA_PUBLIC_H, the LabCamera target and LabCameraCxx SwiftPM sources. A C API case is in tests/LabCameraAnimationTests.cpp. samples/swiftui uses it for tap-to-retarget: lc_pose_looking_at + lc_transition_begin(0.5, lc_ease_in_out), MetalRenderer advances with lc_transition_update and CACurrentMediaTime dt, and drag/pinch finish the pan before taking over. Gotcha: after adding a public header, a SwiftPM build can use a stale Clang module cache and not see the new symbols; swift package clean fixed it.
+
+--- rope f-labcameraimgui-no-longer-takes-labcamera-imgui-path-from
+LabCameraImGui no longer takes LABCAMERA_IMGUI_PATH from examples/Navigator/third. The root CMake defines an imgui target (or accepts one a parent defined) inside if(LABCAMERA_IMGUI OR LABCAMERA_EXAMPLES), and LabCameraImGui consumes its include dirs via $<TARGET_PROPERTY:imgui,INTERFACE_INCLUDE_DIRECTORIES> rather than target_link_libraries, because linking an unexported target into the installed static lib breaks install(EXPORT); the public LabCameraImGui.h does not include imgui.h, so only the include path is needed. The case split is fixed: cpp/LabCameraImGui.cpp and cpp/include/LabCamera/LabCameraImGui.h.
+
+--- rope f-lc-tourcontroller-and-lc-keyframe-are-in-labcameraanimation
+lc::TourController and lc::Keyframe are in LabCameraAnimation.h/.cpp. Keyframe carries Pose, seconds, Ease, holdSeconds. The tour owns a TransitionController and delegates each segment; every segment starts from the camera's current pose, so restart after cancel begins where the camera is. setKeyframes/enqueue/clear, start, update(dt), cancel, loop, active, status, progress, segmentProgress, size, currentIndex. Boundaries are observed on the next update; dt is not carried across them. progress=(index+fraction)/count, holds count the held keyframe complete, loops reset. Tests folded into tests/LabCameraAnimationTests.cpp cover chaining, holds, loop, cancel/restart, empty and zero-duration/zero-hold; ctest passes 100%. samples/orbit runs a three-cube tour on T (1.2s legs, 0.35s holds, Ease::InOut); pointer or scroll cancels and T restarts.
+
+--- rope f-navigator-is-deleted-examples-navigator-examples-itself-its
+Navigator is deleted (examples/Navigator, examples/ itself, its add_subdirectory, and the sokol/tinygizmo FetchContent declarations). LABCAMERA_EXAMPLES now builds only samples/orbit and fetches only GLFW; LabCameraImGui builds under LABCAMERA_IMGUI alone. The root project was renamed from Navigator to LabCamera, which fixed a real packaging bug: write_basic_package_version_file uses LabCamera_VERSION_MAJOR/MINOR, undefined under project(Navigator), so the installed LabCameraConfigVersion.cmake said PACKAGE_VERSION "."; it now says 0.3. Gizmo review before deletion: gizmo.c/h were sokol pipeline/shader wrappers over tinygizmo triangles with no camera logic. No gamepad path survives; sokol_gamepad.h was a sokol/AppKit adapter, and a future gamepad sample should feed the same lc::InteractionMode deltas. Remaining gizmo/navigator identifiers are the LabCameraImGui panel's own joystick widget, not the deleted example. Measured: recursive clone under GIT_SSH_COMMAND=/usr/bin/false with no submodules; off has no _deps, IMGUI=ON builds and installs, EXAMPLES=ON builds orbit with only glfw.
+
+--- rope f-navigator-is-rejected-as-the-example-of-record-because-it
+Navigator is rejected as the example of record because it is a sokol/Dear ImGui/tinygizmo application that links LabCamera, not a sample of LabCamera: a reader copies its immediate-mode shell, transform gizmo and gamepad free camera instead of the mount/optics/sensor model or the interaction controller. The ssh submodule trio is a consequence of that framing, not the primary reason. gizmo.c/gizmo.h are sokol GPU pipeline and shader wrappers over tinygizmo triangles and contain no camera or interaction logic worth moving into cpp/LabCameraInteraction.cpp. Recorded 2026-11-23; README.md now says Navigator is obsolete and that no replacement sample exists yet.
+
+--- rope f-samples-orbit-click-retargeting-popped-the-view-lower-right
+samples/orbit click retargeting popped the view lower-right because GLFW cursor positions are window coordinates (points on Retina) while the camera viewport is framebuffer pixels. Measured on 2026-11-24: window 1280x800, framebuffer 2560x1600, scale 2.00. A center click (640,400) was read as the 25%/25% point of the 2560x1600 viewport, so the hit ray landed up-left and retargeting there moved the subject down-right. Fix: scale cursor by framebuffer/window before pick/begin/update, and scale the 60-point scroll notch by the same factor so dolly feel is display-independent. The SwiftUI sample already did this with displayScale. Rule: pointer positions and viewport dimensions passed to LabCamera must be in the same unit.
+
+--- rope f-samples-orbit-opens-with-lc-tourcontroller-keyframes-a-zero
+samples/orbit opens with lc::TourController keyframes: a zero-duration long-shot keyframe at eye (24,28,36) looking at the middle cube with a 1.2s hold, then an oblique eye (-11,5,15) over 2.4s with a 0.6s hold, then the original home eye (8,6,12) over 1.8s. The zero-duration first keyframe snaps to the wide shot because TourController::start otherwise begins from the camera's current pose; the hold establishes the shot. Input cancels the intro; T replaces it with the three-cube tour, and a tourShowsCubes flag keeps the intro from driving the cube tint. Verified initial position (24,28,36) and a full ~6s run.
+
+--- rope f-samples-orbit-retargets-with-a-500-ms-pan-instead-of-a-snap
+samples/orbit retargets with a 500 ms pan instead of a snap: the new orbit centre is set immediately, the eye stays fixed, and the mount orientation slerps to the new look-at with smoothstep easing. A drag during the pan lands it immediately and orbits from the final orientation; scroll does the same before dollying. A ray/AABB pick gives the world-space surface point, and a billboarded 48-segment ring pulses there (scale 0.16 to ~1.31, alpha 1 to 0 over 650 ms) drawn last with depth testing off. An off-cube click leaves a 0.65-unit red/green/blue gnomon at the effective hit-tester anchor; a cube click hides it and tints the cube. Shader gained uUnlit and uAlpha; pulse blends with src-alpha/one-minus-src-alpha. Builds warning-free; forced-state startup self-test ran without crashing.
+
+--- rope f-swiftui-sample-measured-2026-11-24-clean-recursive-clone
+SwiftUI sample measured 2026-11-24: clean recursive clone under GIT_SSH_COMMAND=/usr/bin/false into a directory not named LabCamera builds and launches; MTL_DEBUG_LAYER=1 MTL_SHADER_VALIDATION=1 reports no errors; a 100 px arcball drag on 1600x1200 is 10.14 degrees at constant distance 15.264; zoom(1.1) moves 15.264 to 13.877; projecting cube (3,1,0) and retargeting there sets the orbit centre to (3.00,1.00,0.00) and selects cube 2. Metal needs a depth remap from LabCamera's OpenGL z in [-1,1] to Metal's [0,1], done in MetalRenderer.metalProjection. A separate SpatialTapGesture alongside DragGesture(minimumDistance:0) can be eaten on macOS; the tap is the drag's onEnded with a 3-point threshold instead.
+
+--- rope f-the-db9-store-is-not-committed-the-committed-artifact-is-an
+The db9 store is not committed; the committed artifact is an ergonomic db9script export, regenerated whenever the graph moves. Regenerate from the repository root with db9script export .todo.db9 todo.db9script --ergonomic: about 32 KB against a 639 KB store, and against a 61 KB trusted export whose content objects a diff cannot read. Each rope renders as --- rope Markdown, so an edit to one task is a paragraph diff under that heading rather than a wall of bytes. Deliberately no line count is quoted here, because this fact lives inside the file whose line count it would quote. Validate against the trusted form and not against the committed file: db9script export .todo.db9 /tmp/check.db9script followed by db9script validate .todo.db9 /tmp/check.db9script answers agree with exit 0, while validating the ergonomic file exits 1 reporting objects only in db, which is the rope version history the ergonomic form intentionally drops - the tool documents that it drops history and signatures, and a triple-set comparison confirms it, the store holding rope.v.0000000001 and rope.v.0000000002 per node with rope.nversions where a rebuilt store carries one version per rope. Do not pass --prune: it garbage collects the unreferenced terms and validate then reports terms only in db, so the few dozen lines it saves cost the one check that separates a real divergence from expected history. Rebuilding the committed file with db9script create on a fresh path reproduces all seven nodes (one project and six tasks), all seven todo.blocked-by edges and both fact records, and todo9 list renders the tree identically; the store therefore stays local as the only holder of rope history while git reviews the graph. One counting trap: db9script query prints a trailing (N triple(s)) line, so grep -c over its output counts one more than the truth.
+
+--- rope f-the-first-camera-first-sample-lives-in-samples-orbit-not
+The first camera-first sample lives in samples/orbit, not examples/: examples/ still holds Navigator until t-samples-delete-navigator, and samples/ is the layout for camera-first work. It speaks the C++ lc::InteractionController and lc::DefaultHitTester surface with lc_camera as state of record, because that is what the LabGL tron showcase uses; the C API remains the surface a Swift clang module wraps. Rendering is GLFW 3.4 plus OpenGL 3.3 core, GLFW fetched over https at a pinned tag, deliberately not sokol: Navigator's sokol/imgui/tinygizmo stack is the cost the arc removes. Configure with -DLABCAMERA_EXAMPLES=ON, run samples/orbit/orbit from the build tree.
+
+--- rope f-the-orbit-sample-fixes-its-subject-at-three-2-unit-cubes-on
+The orbit sample fixes its subject at three 2-unit cubes on a 10-unit grid with the orbit centre on the middle cube, eye about 15.3 units out, and states that scale beside the interaction setup because pointer deltas are normalized by viewport size and the input buffer is in world units. Measured: 100 px horizontal drag at 1280 px width with orbitSpeed 2.0 is 8.95 degrees of yaw at constant distance 15.264; one scroll notch through Dolly with dollySpeed 8.0 at 800 px height moves the eye 0.6 units. Scroll-up is fed as a negative 60 px pointer offset because the dolly moves along the mount's +Z, away from the subject; the sample clamps the eye at 2.5 units because the controller leaves near clamping to the host.
+
+--- rope f-the-samples-arc-deleted-navigator-before-writing-the
+The samples arc deleted Navigator before writing the SwiftUI sample, reversing the umbrella's recorded preference. The deletion's hard edge was a replacement existing, which samples/orbit satisfies; the Swift sample does not depend on Navigator, so keeping sokol/tinygizmo in the fetch path for another step bought no safety. The umbrella rope records the reversal; the only remaining step is t-samples-swiftui-gestures.
+
+--- rope f-the-samples-arc-is-closed-2026-11-24-all-five-tasks-and-the
+The samples arc is closed 2026-11-24: all five tasks and the umbrella are done, and todo9 next is empty. The tree has samples/orbit (C++, GLFW + OpenGL 3.3, lc:: surface) and samples/swiftui (SwiftUI + Metal, C surface), no examples/ directory, no .gitmodules, no gitlinks, and lazy pinned FetchContent for imgui and GLFW. The README describes exactly those two samples; the Navigator-obsolete sentence was retired with the directory, per the delete task's stricter rule. The project is now project(LabCamera VERSION 0.3.0), which fixed the installed package version file.
+
+--- rope f-the-swiftui-sample-is-samples-swiftui-a-nested-swiftpm
+The SwiftUI sample is samples/swiftui, a nested SwiftPM executable (macOS 14) that depends on the repository with .package(name: "LabCamera", path: "../..") and renders through MetalKit with embedded shader source. It speaks the C lc_i_*/lc_camera_* surface, not lc::InteractionController, because Swift can consume the plain C header without C++ interoperability and beginGesture returns std::unique_ptr<Gesture> which Swift cannot hold. The C++ sample speaks lc::; both opening comments carry the same sentence that the recipe is world-up constraint, orbit-centre constraint, begin/update/end. Drag is arcball via lc_i_ttl_interaction, pinch scales distance proportionally (C dolly treats a pixel as a world unit), a click under 3 points retargets by ray/sphere pick with ground-plane fallback, predicted end values are ignored, and there is no two-finger pan. The local dependency must be named explicitly because .package(path:) derives identity from the checkout directory name.
+
+--- rope t-lc-animation-umbrella
+# the animation arc: what a transition is, how it composes with input, and what the tour adds
+
+## The design gap
+
+`lc::InteractionController` is input-driven: it begins, updates and ends gestures from pointer or
+device deltas. It has no notion of time. The only smooth camera move in the tree is
+`samples/orbit`'s local 500 ms slerp, and the SwiftUI sample has its own zoom. That is a library
+gap, not a sample gap.
+
+## The primitive
+
+A transition captures the camera's current pose and interpolates position (lerp) and orientation
+(shortest-arc slerp) to a target pose over a host-supplied duration, with begin/end easing flags.
+It is advanced by `update(camera, dt)`; the host owns the clock. `begin` always starts from the
+current pose, so retargeting mid-flight is natural. `cancel` stops at the current pose; `finish`
+lands on the target.
+
+The timing flag is the four-state `Ease`: `Linear` (no/no), `In` (ease at begin), `Out` (ease at
+end), `InOut` (both). This is the literal begin/end ease/no-ease pair in one enum.
+
+## The tour
+
+A tour is a sequence of transitions. Each segment starts from the pose the previous one ended at,
+so keyframes only carry destinations, durations, easing and optional holds. It is a sequencer, not
+a second camera model. Loop and cancellation are the tour's concerns, not the transition's.
+
+## The one fork worth recording
+
+Pose interpolation is exact for a pan/tilt with a fixed eye (the sample's click retarget). It is
+not the same as keeping a subject centred while the eye moves: independently lerping position and
+slerping orientation does not guarantee the subject stays under the same screen point. If a tour
+needs that, it needs a look-at mode that recomputes orientation from the interpolated eye and a
+target each frame. Do not hide the difference behind a single "look at" convenience.
+
+## Composition with input
+
+Input preempts animation. The host cancels or finishes the transition when a gesture begins; the
+animation layer never starts or owns a gesture. Both layers mutate the same `lc_camera`; they must
+not run at the same time.
+
+## Order
+
+1. `t-lc-transition-controller` - the primitive and the sample's use of it.
+
+2. `t-lc-transition-tests` - headless proof of endpoints, easing, slerp, retarget and zero
+duration.
+
+3. `t-lc-tour-controller` - keyframes, holds, loop, cancellation.
+
+4. `t-lc-transition-c-api` - only if Swift should share the recipe.
+
+## Done when
+
+1. The transition controller is in the library and `samples/orbit` uses it.
+
+2. The headless tests pass.
+
+3. The tour controller is in the library and tested, or this node records why the tour is not
+worth building.
+
+4. The C API is either implemented and used from Swift, or explicitly declined with the reason.
+
+5. The composition rule (input preempts animation) is written in the header, not just here.
+
+## Step 1 landed (2026-11-24)
+
+The transition primitive is in the library and the sample uses it. `LabCameraAnimation.h/.cpp`
+provides `lc::Pose`, `lc::Ease`, `lc::TransitionStatus`, `lc::TransitionController` and
+`lc::poseLookingAt`; the controller captures the current pose on `begin`, advances by host-supplied
+`dt`, supports `finish` and `cancel`, and reports progress and status. CMake and SwiftPM include the
+new source; `samples/orbit` no longer carries its local slerp and drives its 500 ms retarget through
+`begin(cam, poseLookingAt(...), 0.5f, Ease::InOut)` and `update(cam, dt)`.
+
+The headless check measured: linear midpoint 5.0 of a 0..10 move, `InOut` quarter 1.5625, zero
+duration snaps, retarget from a midpoint starts at the current pose (1.0, not the original 2.0),
+cancel stops in place, finish lands on target, and a far-side quaternion still takes the 5-degree
+short path. The sample builds warning-free and a forced-state pan/pulse/gnomon run stays alive.
+
+Still open: the permanent CTest target (`t-lc-transition-tests`), the tour sequencer
+(`t-lc-tour-controller`), and the C wrapper decision (`t-lc-transition-c-api`). The umbrella's
+done-when remains gated on those.
+
+## Transition tests landed (2026-11-24)
+
+`t-lc-transition-tests` is done. `tests/LabCameraAnimationTests.cpp` is a CTest executable built
+with `-DLABCAMERA_TESTS=ON`; it covers linear endpoints, the four easing curves, shortest-arc
+slerp, zero/negative duration, non-positive dt, retarget-from-current-pose, cancel/finish, and
+`poseLookingAt`. The run reports `100% tests passed out of 1` in 0.24 s.
+
+The tour-specific cases (segment chaining, holds, loop, cancellation) were split into
+`t-lc-tour-tests`, blocked by `t-lc-tour-controller`, so the transition tests could close without
+claiming coverage of a controller that does not exist yet. The umbrella now blocks on that task
+too.
+
+Still open: `t-lc-tour-controller`, `t-lc-tour-tests`, and `t-lc-transition-c-api`.
+
+## Tour landed (2026-11-24)
+
+`t-lc-tour-controller` and `t-lc-tour-tests` are done. `lc::Keyframe` and `lc::TourController`
+live beside the transition controller; the tour delegates every segment to a
+`TransitionController`, starts each from the camera's current pose, and sequences travel and holds.
+`progress()` counts a held keyframe as complete and resets on a loop; `segmentProgress()` is the
+transition progress or 1 during a hold. The header documents that a boundary is observed on the
+next update and that dt is not carried across it.
+
+The tour tests were folded into the existing CTest executable: chaining, holds, loop, cancel and
+restart, empty tour, and zero-duration/zero-hold. All pass. `samples/orbit` now runs a scripted
+three-cube tour on T (1.2 s legs, 0.35 s holds, `Ease::InOut`), with the cube tint following the
+tour and any pointer/scroll input cancelling back to manual control. A forced-start run stayed
+alive.
+
+The only open piece is `t-lc-transition-c-api`: implement the C wrapper and use it from Swift, or
+record why the C++ API is enough. The umbrella stays gated on that decision.
+
+## The C API landed; the arc is closed (2026-11-24)
+
+`t-lc-transition-c-api` is done. `LabCameraAnimationC.h` is a plain-C wrapper over
+`lc::TransitionController` - create/free, begin/update/finish/cancel, active/progress, and
+`lc_pose_looking_at`. It is in the library and the SwiftPM sources, covered by a CTest case, and
+`samples/swiftui` now uses it for tap-to-retarget: the renderer supplies dt, a drag or pinch
+finishes the pan before taking over, and the Swift sample can build without C++ interop for the
+transition itself.
+
+All five tasks in the arc are closed: the transition primitive, its tests, the tour sequencer,
+its tests, and the C surface. The transition is in `samples/orbit` and `samples/swiftui`; the tour
+runs in `samples/orbit` on T. The composition rule (input preempts animation; the library never
+reads a clock) is written in both headers.
+
+--- rope t-lc-tour-controller
+# a sequencer that chains transitions into a camera guided tour
+
+## What is being asked for
+
+The transition controller animates one pose target. A guided tour is a sequence of those
+transitions: each segment starts from the pose the previous one ended at, so the caller supplies
+only the next destination, its duration and its easing.
+
+Add a thin `lc::TourController` (same header or a sibling header) with:
+
+- `Keyframe { Pose pose; float seconds; Ease ease; float holdSeconds; }`.
+
+- `setKeyframes(std::vector<Keyframe>)` and/or `enqueue(Keyframe)`.
+
+- `loop(bool)`.
+
+- `update(camera, dt)` returns `Active` / `Completed` / `Cancelled` and advances through holds.
+
+- `cancel(camera)` stops the tour at the current pose.
+
+- `active()`, `progress()` (overall), and current-segment progress.
+
+The tour is a sequencer, not a second camera model: it delegates each segment to a
+`TransitionController`. It must not read a clock.
+
+## Done when
+
+1. The tour builds on the transition controller and is covered by the headless tests.
+
+2. A segment starts from the camera's current pose, including after a cancel or an interruption.
+
+3. Holds, loop and completion are observable and tested.
+
+4. `samples/orbit` (or a second small sample) can run a short scripted tour, or the task records
+why it is not worth a sample.
+
+## What was built, measured
+
+`lc::Keyframe` and `lc::TourController` live in `LabCameraAnimation.h/.cpp` next to the
+transition controller. The tour owns a `TransitionController` and delegates each segment to it; it
+never reads a clock.
+
+- `Keyframe { Pose pose; float seconds; Ease ease; float holdSeconds; }`.
+
+- `setKeyframes(std::vector<Keyframe>)` replaces and stops; `enqueue` appends; `clear` removes.
+
+- `start(camera)` begins at keyframe zero from the camera's current pose and restarts an active
+tour; an empty tour reports Completed.
+
+- `update(camera, dt)` advances one dt step through travel or hold and returns Active / Completed /
+Cancelled. A segment or hold boundary is observed on the next call; dt is not carried across a
+boundary. That is documented in the header.
+
+- `cancel(camera)` stops at the current pose; `loop(bool)`, `active()`, `status()`, `progress()`,
+`segmentProgress()`, `size()` and `currentIndex()` expose the state.
+
+Each segment starts from the camera's current pose, so a restart after `cancel` or an interruption
+begins where the camera actually is. `progress()` is `(index + fraction) / count`, counts a held
+keyframe as complete, and resets to zero when a loop starts the next pass. `segmentProgress()` is
+the transition's progress, or 1 during a hold.
+
+## Tests and sample
+
+`t-lc-tour-tests` was folded into the existing CTest executable rather than left as a separate
+target. New cases cover: segment chaining and completion, holds (including a hold shorter than the
+next dt step), loop reset and restart, cancel plus restart-from-current-pose, empty tour, and a
+zero-duration/zero-hold keyframe. CTest reports `100% tests passed out of 1`.
+
+`samples/orbit` now has a scripted tour: press T to travel to each of the three cubes (1.2 s per
+leg, 0.35 s hold, `Ease::InOut`, eye moving with the subject). The selected cube tint follows the
+tour index. Any pointer press or scroll cancels the tour and hands the camera back; T restarts it.
+A forced-start run of the tour stayed alive with no errors.
+
+--- rope t-lc-tour-tests
+# tests for tour sequencing: segment chaining, holds, loop and cancellation
+
+## What is being asked for
+
+When `t-lc-tour-controller` lands, extend the CTest suite beyond the single-segment transition
+tests. The tour is where sequencing bugs live, so the tests should cover:
+
+- a segment starts from the pose the previous segment ended at, including after a cancel;
+
+- a keyframe's `holdSeconds` elapses before the next segment starts;
+
+- `loop(true)` restarts at the first keyframe without a jump;
+
+- `cancel` stops the tour at the current pose and reports Cancelled;
+
+- overall progress and current-segment progress are monotonic and bounded;
+
+- a zero-duration segment and an empty keyframe list are harmless.
+
+These are headless tests on the same executable or a sibling target, advanced with fixed `dt`
+steps. They belong with the animation tests, not in a sample.
+
+## What was built
+
+The tour cases were added to the existing `tests/LabCameraAnimationTests.cpp` rather than a second
+executable:
+
+- two-segment chaining and Completion;
+
+- a hold that spans multiple dt steps and a hold shorter than the next step;
+
+- loop reset and the next pass;
+
+- cancel at the current pose and restart from that pose;
+
+- empty tour reports Completed;
+
+- zero-duration, zero-hold keyframe advances and completes.
+
+`ctest --test-dir build --output-on-failure` still reports `100% tests passed out of 1`.
+
+--- rope t-lc-transition-c-api
+# a C surface for transitions so Swift can use the same controller
+
+## What is being asked for
+
+The modern interaction controller is C++ only, and the SwiftUI sample speaks the C API for that
+reason. If the animation controller is to be usable from Swift without C++ interoperability, it
+needs a C surface:
+
+- an opaque `lc_transition` handle with create/free;
+
+- `lc_transition_begin(handle, lc_camera*, lc_v3f position, lc_quatf orientation, float seconds, lc_ease ease)`;
+
+- `lc_transition_update(handle, lc_camera*, float dt)` returning a C status enum;
+
+- `lc_transition_finish`, `lc_transition_cancel`, `lc_transition_active`,
+`lc_transition_progress`;
+
+- a C `lc_pose_looking_at` helper.
+
+This is a wrapper over the C++ controller, not a second implementation. Add it only if the SwiftUI
+sample is meant to share the transition recipe; otherwise record that the C++ API is enough for
+now and leave this task closed as not-needed.
+
+## What was built, measured
+
+`cpp/include/LabCamera/LabCameraAnimationC.h` is a plain-C header and
+`cpp/LabCameraAnimationC.cpp` is a wrapper over `lc::TransitionController`, not a second
+implementation. It defines:
+
+- opaque `lc_transition` plus `lc_transition_create` / `lc_transition_free`;
+
+- `lc_ease` (`lc_ease_linear`, `lc_ease_in`, `lc_ease_out`, `lc_ease_in_out`);
+
+- `lc_transition_status` (`lc_transition_status_active`, `lc_transition_status_completed`,
+`lc_transition_status_cancelled`) - the values carry the `_status_` infix because
+`lc_transition_active` is the function;
+
+- `lc_transition_begin(transition, camera, position, orientation, seconds, ease)`,
+`lc_transition_update(transition, camera, dt)`, `lc_transition_finish`,
+`lc_transition_cancel`, `lc_transition_active`, `lc_transition_progress`;
+
+- `lc_pose` plus `lc_pose_looking_at(position, target, up)`.
+
+Null handles and null cameras are safe no-ops or `Cancelled`; `lc_transition_create` uses
+`new (std::nothrow)`. The header is included in `LABCAMERA_PUBLIC_H` and the source in the
+`LabCamera` target and `LabCameraCxx` SwiftPM sources.
+
+The existing CTest executable gained a C API case: create/begin/update/progress/completion,
+finish, cancel and `Cancelled`, null-handle behaviour, and `lc_pose_looking_at`. CTest still
+reports `100% tests passed out of 1`.
+
+`samples/swiftui` now uses the C surface for its tap retarget: `lc_pose_looking_at` builds the
+look-at pose, `lc_transition_begin(..., 0.5, lc_ease_in_out)` starts the pan, and `MetalRenderer`
+advances it each frame with `lc_transition_update` and a `CACurrentMediaTime` dt. A drag or pinch
+calls `lc_transition_finish` before taking the camera over, matching the C++ sample's policy. The
+sample builds clean after `swift package clean` (the first build after adding the header used a
+stale module cache and could not see the new symbols); a forced transition at launch ran for two
+seconds without errors.
+
+--- rope t-lc-transition-controller
+# a time-driven transition controller so a camera can pan to a target over a duration instead of snapping
+
+## What is being asked for
+
+The camera library has an input-driven `lc::InteractionController` and no time-driven counterpart.
+`samples/orbit` currently carries a local 500 ms quaternion slerp (`panFrom`/`panTo`/`panActive`)
+for its click-to-retarget pan. That is the forcing function: put the primitive in the library.
+
+Add `cpp/include/LabCamera/LabCameraAnimation.h` and `cpp/LabCameraAnimation.cpp` with:
+
+- `lc::Pose` - `{ lc_v3f position; lc_quatf orientation; }`.
+
+- `lc::Ease` - `Linear`, `In`, `Out`, `InOut` (the four begin/end ease combinations).
+
+- `lc::TransitionStatus` - `Active`, `Completed`, `Cancelled`.
+
+- `lc::TransitionController`: `begin(camera, targetPose, seconds, ease)` captures the camera's
+*current* pose and starts a transition; a second `begin` retargets from where the camera is now.
+`update(camera, dt)` advances by host-supplied `dt` and returns the status; `finish(camera)` jumps
+to the target; `cancel()` stops at the current pose; `active()`, `progress()`, `from()` and `to()`
+expose the state. The library never reads a wall clock and never includes GLFW/AppKit.
+
+- `lc::poseLookingAt(position, target, up)` - the convenience that builds a target pose; the
+controller itself only interpolates poses.
+
+## Semantics
+
+- Position is lerped; orientation is shortest-arc slerped (sign-flip when the dot product is
+negative).
+
+- Easing: `Linear` = no/no, `In` = ease at the beginning, `Out` = ease at the end, `InOut` = both.
+Use smoothstep for `InOut`; the other two are the corresponding half-curves.
+
+- `seconds <= 0` snaps to the target and reports `Completed`.
+
+- `dt <= 0` does not move time backwards.
+
+- The controller mutates the mount only. Optics, aperture and sensor are untouched.
+
+- Input preempts animation. The host cancels or finishes the transition when a gesture starts; the
+animation layer never starts or owns a gesture. This rule belongs in the header comment.
+
+## Done when
+
+1. The header and source are in the library, added to `CMakeLists.txt` (`LABCAMERA_PUBLIC_H` and
+the `LabCamera` sources) and to `Package.swift`'s `LabCameraCxx` sources.
+
+2. `samples/orbit` uses the controller for its retarget pan and the local slerp/pan state is gone.
+
+3. A headless check confirms: t=0 is the from pose, t=1 is the target, a mid-point with `Linear` is
+the average, a mid-point with `InOut` is smoothstepped, a shortest-arc slerp takes the short
+way, a zero duration snaps, and a retarget mid-flight starts from the current pose.
+
+## What was built, measured
+
+`cpp/include/LabCamera/LabCameraAnimation.h` and `cpp/LabCameraAnimation.cpp` are in the library:
+
+- `lc::Pose` (position + orientation), `lc::Ease` (`Linear`, `In`, `Out`, `InOut`),
+`lc::TransitionStatus` (`Active`, `Completed`, `Cancelled`).
+
+- `lc::TransitionController` with `begin(camera, pose, seconds, ease)`,
+`begin(camera, position, orientation, seconds, ease)`, `update(camera, dt)`,
+`finish(camera)`, `cancel()`, `active()`, `progress()`, `from()`, `to()`.
+
+- `lc::poseLookingAt(position, target, up)`.
+
+- The header states the composition rule: input preempts animation; the library never reads a
+clock and never starts a gesture.
+
+The implementation lerps position and shortest-arc slerps orientation (sign flip when the dot is
+negative, nlerp near 1). `In`/`Out` are quadratic half-curves; `InOut` is smoothstep. `seconds <= 0`
+snaps and reports `Completed`; `dt <= 0` is clamped. `cancel` stops at the current pose; `finish`
+lands on the target. `begin` captures the current camera pose, so a retarget mid-flight starts from
+where the camera is.
+
+`CMakeLists.txt` adds the header to `LABCAMERA_PUBLIC_H` and the source to `LabCamera`; `Package.swift`
+adds the source to `LabCameraCxx`. `samples/orbit` now includes `LabCameraAnimation.h`, owns a
+`lc::TransitionController`, and its `startPan` calls `poseLookingAt` + `begin(..., 0.5f, Ease::InOut)`. The local `panFrom`/`panTo`/`slerp` implementation is gone; the loop computes `dt`
+from `glfwGetTime` (clamped to 0.1 s) and calls `update(cam, dt)`. `finishPan` calls
+`transition.finish`, so drag and scroll still land the pan before taking over.
+
+Headless check on 2026-11-24 against the built library:
+
+- Linear transition, from x=0 to x=10 over 1 s: midpoint x=5.000, progress 0.5, status Active;
+end x=10.000, progress 1.0, status Completed.
+
+- `InOut` at progress 0.25: x=1.5625, which is 10 * smoothstep(0.25), not 2.5.
+
+- Zero duration: camera is at the target immediately; `update` reports Completed.
+
+- Retarget: a transition interrupted at its midpoint starts the next one from x=1.000 (the current
+pose), not from the original x=2.000.
+
+- Cancel: camera stays at the current pose, status Cancelled. `finish` on an active transition
+lands at the target (10.000).
+
+- Shortest arc: a target orientation represented on the far side of the quaternion sphere still
+takes the short path; the midpoint is 5.00 degrees from the start, not 175.
+
+The sample builds warning-free, and a forced-state run that starts a pan, a pulse and a gnomon at
+startup stayed alive with no errors. A permanent CTest target is the separate
+`t-lc-transition-tests` task; this task's headless check is the temporary harness above.
+
+--- rope t-lc-transition-tests
+# headless tests for easing, slerp, retargeting and zero-duration transitions
+
+## What is being asked for
+
+The animation controller must be testable without a window. Add a C++ test target (CTest) or a
+small standalone test executable guarded by an option such as `LABCAMERA_TESTS`, covering:
+
+- `Linear` midpoint is the arithmetic average of position and the slerp midpoint of orientation.
+
+- `In`, `Out`, `InOut` produce the expected eased fractions at t=0.25, 0.5, 0.75.
+
+- Shortest-arc slerp: orientations 350 degrees apart take the 10-degree path, not the 350-degree
+one.
+
+- `seconds <= 0` snaps and reports `Completed`.
+
+- A retarget during a transition starts from the current pose, not the original from-pose.
+
+- `cancel` leaves the camera at the current pose; `finish` lands on the target.
+
+Tour tests are split into `t-lc-tour-tests`, gated on `t-lc-tour-controller`; this task covers
+the transition controller only.
+
+Tests use fixed `dt` steps and compare with a small epsilon. No GLFW, no Metal, no files.
+
+## What was built, measured
+
+`tests/LabCameraAnimationTests.cpp` and `tests/CMakeLists.txt` exist. The root CMake gained
+`LABCAMERA_TESTS` (default OFF); when it is ON, `enable_testing()` plus `add_subdirectory(tests)`
+produce a `LabCameraAnimationTests` executable linked to `Lab::LabCamera` and registered with
+CTest. No GLFW, no Metal, no files: the fixed `dt` sequence is the whole environment.
+
+Cases, all passing:
+
+- Linear 0 -> 10 over 1 s: midpoint 5.0, progress 0.5, Active; end 10.0, progress 1, Completed;
+a later update stays Completed and does not move the camera.
+
+- Easing at 0.25: Linear 0.25, In 0.0625, Out 0.4375, InOut 0.15625; InOut at 0.5 is 0.5.
+
+- Shortest arc: a target orientation represented on the far side of the quaternion sphere still
+takes the 10-degree path; midpoint 5.0 degrees from the start and 5.0 from the target.
+
+- Zero duration snaps and reports Completed; negative duration snaps too.
+
+- Non-positive `dt` does not advance progress or move the camera.
+
+- Retarget at a midpoint starts from the current pose (1.0), not the original start (2.0), and
+then travels 1.0 -> 5.5.
+
+- Cancel holds the current pose and reports Cancelled; finish lands on the target and reports
+Completed.
+
+- `poseLookingAt` keeps the requested position and points its view direction at the target.
+
+Measured 2026-11-24 with CMake 4.4.3 / AppleClang 21:
+
+cmake -S . -B build -DLABCAMERA_TESTS=ON
+cmake --build build
+ctest --test-dir build --output-on-failure
+...
+100% tests passed out of 1
+Total Test time (real) = 0.24 sec
+
+--- rope t-samples-delete-navigator
+# delete Navigator and the three submodule dependencies it is the only consumer of
+
+## What is being asked for
+
+Remove `examples/Navigator` and everything it exists to use: the sokol translation units in that
+directory, the imgui and tinygizmo and sokol checkouts under `third/`, and the `add_subdirectory`
+at `CMakeLists.txt:98`. This is the follow-on: it happens once `t-samples-orbit-demo` has something
+to show and `t-samples-navigator-obsolete` has said why.
+
+## Steps, in the order that keeps the tree buildable
+
+1. Untangle `LabCameraImGui` first. `CMakeLists.txt:37-47` builds it when `LABCAMERA_IMGUI` or
+`LABCAMERA_EXAMPLES` is set, and its include dirs come from `LABCAMERA_IMGUI_PATH`, which
+defaults at `CMakeLists.txt:12` to `examples/Navigator/third/imgui`. Point it at the fetched
+imgui target from `t-samples-fetchcontent`, or drop the path option and require a host-supplied
+imgui - then say which in the `option()` text, because that string is the only documentation the
+option has.
+
+2. Remove `LABCAMERA_EXAMPLES` from the `if` at `:37` in the same change, so the library target no
+longer depends on whether an example is being built.
+
+3. Delete the directory, `third/` included, and `.gitmodules` if
+`t-samples-fetchcontent` has not already done it. The submodule *directories* surviving as
+untracked leftovers on existing clones is fine; the gitlink entries are what matter.
+
+4. Retire the README sentence `README.md:56` says ("examples/Navigator is a demo app demonstrating
+the use of LabCamera") and point at the replacement sample. `t-samples-navigator-obsolete`
+writes the reason; this task writes the pointer.
+
+## Hazards
+
+- `cpp/LabCameraImgui.cpp` versus the `cpp/LabCameraImGui.cpp` spelling at `CMakeLists.txt:40`: any
+edit to that line is the moment to fix the case, since a Linux build reads the file name
+literally.
+
+- `sokol_gamepad.h` and the sokol translation units are the only gamepad handling in the
+repository. If controller input is meant to survive Navigator, it needs a home in the interaction
+layer or a note that it does not; do not let it go out as a side effect of `rm -rf`.
+
+- Look over `gizmo.c` and `gizmo.h` once before deleting, per the note in
+`t-samples-navigator-obsolete`, and record the answer either way.
+
+- The gizmo shaders (`gizmo.glsl`, generated `gizmo_glsl.h`) go with it; nothing else in the tree
+includes them, and a grep for `gizmo` after the deletion should come back empty apart from
+whatever the new sample chooses to borrow deliberately.
+
+## Done when
+
+1. `git ls-files | grep -c navigator` and `test -f .gitmodules` both report nothing.
+
+2. A clean clone with `LABCAMERA_IMGUI=ON` still configures and builds `LabCameraImGui`, and so
+does a clean clone with both options OFF.
+
+3. The README describes the samples that exist, and no others.
+
+## What was done, measured
+
+Navigator is gone, and the tree is smaller by more than the example:
+
+- `examples/Navigator` is deleted: `main.cpp`, `gizmo.c`, `gizmo.h`, `gizmo.glsl`,
+`gizmo_glsl.h`, `lab_sokol_config.h`, `sokol.c`, `sokol.cc`, `sokol.mm`, `sokol_gamepad.h` and
+its `CMakeLists.txt`. `examples/` itself no longer exists; `samples/orbit` is the only sample.
+
+- `add_subdirectory(examples/Navigator)` is gone from the root. `LABCAMERA_EXAMPLES` now adds only
+`samples/orbit`, and its option text says it fetches GLFW at a pinned tag.
+
+- `LabCameraImGui` is untangled from the example: the root block is `if (LABCAMERA_IMGUI)`, so the
+library target no longer depends on whether a sample is being built. The imgui `FetchContent`
+declaration sits inside that block and is still the fetched-or-host-supplied target from
+`t-samples-fetchcontent`.
+
+- The sokol and tinygizmo fetch declarations went with the example. `LABCAMERA_EXAMPLES=ON`
+populates only `glfw` now.
+
+- The project was still named `Navigator`, a leftover from when the example was the project. It is
+now `project(LabCamera VERSION 0.3.0 ...)`. This was not cosmetic: `write_basic_package_version_file`
+uses `LabCamera_VERSION_MAJOR` / `LabCamera_VERSION_MINOR`, which the old project name never
+defined, so the installed `LabCameraConfigVersion.cmake` said `PACKAGE_VERSION "."`. It now says
+`0.3`.
+
+- The README describes only what exists: `samples/orbit`, how to build it, and the lazy-fetch
+behaviour. The obsolete-Navigator paragraph is retired rather than left as history.
+
+## The two hazards, answered
+
+- **Gizmo review.** Before deleting, `gizmo.c` / `gizmo.h` were read: they are a sokol pipeline and
+shader wrapper that draws tinygizmo triangles (`draw_gizmo` takes a view-projection matrix and
+vertex/index buffers). No camera or interaction logic was in them, so nothing moved into
+`cpp/LabCameraInteraction.cpp`.
+
+- **Gamepad input.** `sokol_gamepad.h` and the sokol translation units were the only gamepad
+handling in the repository, and they went with the example. No gamepad path survives. A future
+gamepad sample should map device axes into the same `lc::InteractionMode` deltas the pointer
+sample uses; the camera library itself never owned device input. Recorded so this is a decision,
+not a side effect of `rm -rf`.
+
+- A grep for `gizmo` is not empty after the deletion, but the remaining hits are the ImGui panel's
+own joystick widget in `cpp/LabCameraImGui.cpp` (`check_joystick_gizmo`, `NAVGIZMOREGION`), not
+the deleted sokol gizmo. The remaining `navigator` identifiers are the same panel's
+`create_navigator_panel` API. No file path, include, or build reference to the example remains.
+
+## Measured on 2026-11-23
+
+- `git ls-files | grep -ci navigator` is 0; `.gitmodules` does not exist.
+
+- A temporary commit of this tree, cloned with `git clone --recursive` under
+`GIT_SSH_COMMAND=/usr/bin/false`, succeeds with no submodules. In that clone: both options off
+configures and builds with no `_deps`; `-DLABCAMERA_IMGUI=ON` builds `LabCameraImGui`; and
+`-DLABCAMERA_EXAMPLES=ON` builds `samples/orbit/orbit` with only `glfw` in `_deps`.
+
+- On the working tree, `-DLABCAMERA_IMGUI=ON` configures, builds, and installs
+`libLabCamera.a`, `libLabCameraImGui.a` and `LabCameraImGui.h`, and the generated package version
+file reports `PACKAGE_VERSION "0.3"`.
+
+--- rope t-samples-fetchcontent
+# three third-party dependencies arrive as ssh git submodules, so a person fetching LabCamera needs github credentials for code they never build
+
+## What is being asked for
+
+`.gitmodules` declares `examples/Navigator/third/imgui` at `git@github.com:ocornut/imgui.git`,
+`examples/Navigator/third/tinygizmo` at `git@github.com:meshula/tinygizmo.git` and
+`examples/Navigator/third/sokol` at `git@github.com:floooh/sokol.git`. Replace them with
+`FetchContent` declarations on https URLs at pinned tags, compiled through imported targets rather
+than through a path a cache variable points at.
+
+## This is not hypothetical, it was measured on a consumer
+
+LabGL fetches this repository in `cmake/labcamera.cmake` with
+`GIT_REPOSITORY https://codeberg.org/meshula/LabCamera.git`, `GIT_TAG dev`, `GIT_SHALLOW TRUE`,
+and `LABCAMERA_EXAMPLES=OFF`, `LABCAMERA_IMGUI=OFF`: it builds neither the example nor the ImGui
+binding. FetchContent still recurses the submodules, so that consumer's configure dies with
+
+Cloning into '.../labcamera-src/examples/Navigator/third/imgui'...
+git@github.com: Permission denied (publickey).
+fatal: clone of 'git@github.com:ocornut/imgui.git' into submodule path ... failed
+
+retried for all three, on a machine that has an ssh key for the forge it does use and none for
+github. This cost a working build directory today; the workaround was to hand the consumer
+`-DFETCHCONTENT_SOURCE_DIR_LABCAMERA=<an existing checkout>` so nothing was fetched at all.
+A dependent that has never built the examples still has to hold github write-protocol credentials
+for a repository it will not compile. That is the thing being removed.
+
+## What to do
+
+1. Declare imgui, sokol and tinygizmo with `FetchContent_Declare` on `https://` URLs, each pinned
+to a tag or hash, `GIT_SHALLOW TRUE`, and `FETCHCONTENT_TRY_FIND_PACKAGE_MODE` left alone.
+`cmake/labcamera.cmake` in the LabGL checkout is the local precedent for the idiom: both
+repositories fetch by name and tag and neither carries a submodule.
+
+2. Turn the three hand-rolled static libraries in `examples/Navigator/CMakeLists.txt:35-58`
+(`tinygizmo`, `imgui`, and the sokol companion built from `sokol.*` in that directory) into
+uses of the fetched targets, or delete them with the example if `t-samples-delete-navigator`
+lands first.
+
+3. Delete `.gitmodules` and the `examples/Navigator/third` paths in the same change, so the tree
+cannot go back to needing them.
+
+4. Consumer side note worth recording in the README: a project that fetches LabCamera and does not
+want its examples can pass `GIT_SUBMODULES ""` on its own `FetchContent_Declare`, but that is a
+workaround for this repository's problem, not a fix, and it is what the consumer had to do
+today.
+
+## Hazards
+
+- **The library target reaches into the example.** `CMakeLists.txt:12` defaults
+`LABCAMERA_IMGUI_PATH` to `examples/Navigator/third/imgui`, and `CMakeLists.txt:37-47` builds
+`LabCameraImGui` from `cpp/LabCameraImgui.cpp` against that path whenever `LABCAMERA_IMGUI`
+**or** `LABCAMERA_EXAMPLES` is on. So ImGui is not only a dependency of Navigator: it is a
+dependency of a library product through a default path into a submodule of an example. The
+conversion has to give `LabCameraImGui` a fetched imgui *target* to link against, or state that
+the binding now requires the host to supply imgui, and say it in the option text.
+
+- `cpp/LabCameraImgui.cpp` is spelled that way on disk while `CMakeLists.txt:40` names
+`cpp/LabCameraImGui.cpp`. It works because macOS volumes are case-insensitive; it will not on
+Linux. Fix the spelling in this change rather than in a later one that touches the same line.
+
+- Pin tags, not branches. `GIT_TAG dev` in a consumer is already how LabCamera gets fetched, and a
+moved third-party default branch is a build break that nobody in this repository can see coming.
+
+- `LABCAMERA_EXAMPLES` is OFF by default (`CMakeLists.txt:11`), so nothing in CI here builds
+Navigator. The FetchContent path therefore gets no exercise from this repository's own builds
+unless the sample targets that `t-samples-orbit-demo` adds are built by default in a
+developer configuration - decide which, and write it in the README so the answer is findable.
+
+## Done when
+
+1. `git clone --recursive https://github-or-codeberg/meshula/LabCamera.git` succeeds on a machine
+with no github ssh identity, and `.gitmodules` is gone.
+
+2. A consumer fetch that sets neither `LABCAMERA_EXAMPLES` nor `LABCAMERA_IMGUI` clones nothing but
+this repository: the failure quoted above cannot be reproduced.
+
+3. `LabCameraImGui` configures and builds with imgui coming from a fetched target or from a host
+supplied target, and the option text says which.
+
+## What was done, measured
+
+The conversion is in, and it is lazy: nothing is fetched unless a target that needs it is enabled.
+
+- `FetchContent_Declare` now lives inside the blocks that use it. `imgui` is declared in the root
+`CMakeLists.txt` inside `if (LABCAMERA_IMGUI OR LABCAMERA_EXAMPLES)`; `sokol` and `tinygizmo` are
+declared in `examples/Navigator/CMakeLists.txt`, which is only reached when `LABCAMERA_EXAMPLES`
+is on. With both options off, `FetchContent` has nothing to populate.
+
+- Pins: imgui is the `v1.77` tag (`GIT_SHALLOW TRUE`), the release that matches the 2020 sokol the
+example was written against. sokol and tinygizmo have no release tags, so they are pinned to the
+exact commits the submodules pointed at - `d5e619093996c5e11336b507753ca297625a82ea` and
+`f6406e514b6c8bcf848ee7099f79c997559a077d` - with `GIT_SHALLOW FALSE`, because a shallow clone
+cannot check out an arbitrary commit. All URLs are `https://`; no `git@github.com` remains in
+tracked files.
+
+- `.gitmodules` and all three gitlink entries are deleted, as is
+`examples/Navigator/third/ImGui.natvis`. `examples/Navigator/third/` no longer exists.
+
+- `LabCameraImGui` no longer takes an include path from a cache variable pointing into an example.
+`LABCAMERA_IMGUI_PATH` is gone. When no target named `imgui` exists, the root CMake fetches imgui
+and creates the static-library target; when a parent project has already defined `imgui`, nothing
+is fetched and the binding builds against the host's copy. The option text says both things. The
+binding takes imgui's include directories through `$<TARGET_PROPERTY:imgui,...>` rather than a
+link edge, because the public header does not include `imgui.h` and linking it into the installed
+static target would drag an unexported target into `install(EXPORT)`.
+
+- The `cpp/LabCameraImgui.cpp` / `LabCameraImGui.h` case split is gone: both are now spelled
+`LabCameraImGui`, includes updated, and the example and README use the same spelling. This was
+verified by configuring on a case-insensitive volume but with the file names made self-consistent.
+
+- `examples/Navigator/CMakeLists.txt` builds `tinygizmo_impl` and `sokol_impl` from the fetched
+trees (`tinygizmo` ships no CMakeLists; sokol has none either), and the dead `REGENERATE_SHADER`
+block, which reached into a `third/sokol-tools-bin` that was never present, is removed. The
+generated `gizmo_glsl.h` was already checked in, so nothing is lost.
+
+Measured on 2026-11-23 with CMake 4.4.3 and AppleClang 21:
+
+- A temporary commit of this tree, cloned with `git clone --recursive` and
+`GIT_SSH_COMMAND=/usr/bin/false`, succeeds; the clone reports no `.gitmodules` and zero gitlinks.
+A consumer project that `FetchContent`s that commit with both options unset configures and builds
+`Lab::LabCamera` under the same `GIT_SSH_COMMAND=/usr/bin/false`; its `_deps` holds
+`labcamera-*` only, so the failure from the LabGL report cannot be reproduced.
+
+- `-DLABCAMERA_IMGUI=ON` fetches imgui v1.77, builds `imgui` and `LabCameraImGui`, and
+`cmake --install` succeeds with `libLabCameraImGui.a` and `include/LabCamera/LabCameraImGui.h`.
+
+- `-DLABCAMERA_EXAMPLES=ON` fetches sokol and tinygizmo, builds them plus imgui, and links the
+`Navigator` executable.
+
+What remains for `t-samples-delete-navigator`: removing the example also removes the sokol and
+tinygizmo fetch declarations, which exist only for it. The imgui declaration stays because the
+`LabCameraImGui` library product still needs it.
+
+--- rope t-samples-navigator-obsolete
+# Navigator is the only thing the submodule trio exists for, and it is no longer the way to show this library; the call needs writing down before anything is deleted
+
+## The note
+
+`examples/Navigator` is obsolete. It is a sokol and Dear ImGui and tinygizmo application that
+happens to link LabCamera, and it is the reason `.gitmodules` exists at all: imgui, sokol and
+tinygizmo are declared there and compiled only by `examples/Navigator/CMakeLists.txt`. Removing it
+is what makes `t-samples-fetchcontent` a cleanup instead of a translation, and what makes the two
+replacement samples - `t-samples-orbit-demo` and `t-samples-swiftui-gestures` - the face of the
+library rather than an accident of history.
+
+The maintainer's judgement is the sentence above. What this task adds is the sentence *completed*:
+one line in `README.md`, beside the line it replaces, saying what about Navigator no longer
+represents how the library should be used, so that a reader ten months from now does not have to
+guess whether it was the dependency load, the immediate-mode UI, the gizmo interaction, or the
+age of the code. Write the reason, not just the verdict.
+
+## What is there now, measured
+
+- `README.md:56`: "examples/Navigator is a demo app demonstrating the use of LabCamera." That is
+the sentence being retired.
+
+- `CMakeLists.txt:11` `option(LABCAMERA_EXAMPLES "Build LabCamera examples" OFF)`, and
+`CMakeLists.txt:98` `add_subdirectory(examples/Navigator)`. It is off by default, so nothing in
+this repository's own builds compiles it.
+
+- `CMakeLists.txt:37` builds the `LabCameraImGui` library target when
+`LABCAMERA_IMGUI OR LABCAMERA_EXAMPLES`, with include dirs from `LABCAMERA_IMGUI_PATH`, which
+defaults at `CMakeLists.txt:12` to `examples/Navigator/third/imgui`. The example therefore holds
+up a library product from inside its own tree.
+
+- The directory is ten sources plus `CMakeLists.txt` and `third/`: `main.cpp`, `gizmo.c`,
+`gizmo.h`, `gizmo.glsl`,
+`gizmo_glsl.h`, `lab_sokol_config.h`, `sokol.c`, `sokol.cc`, `sokol.mm`, `sokol_gamepad.h`.
+
+## Hazards
+
+- The one-way door is `LabCameraImGui`. Deleting the directory without first moving imgui out from
+under it breaks the library target, not just the example; `t-samples-delete-navigator` carries
+that as its first step.
+
+- `swift/LabCamera/LabCamera.swift` and `Package.swift` are unaffected by any of this - the Swift
+package builds `cpp/` only - so the Swift surface is not a reason to keep the example, and it is
+the reason a SwiftUI sample can arrive without touching CMake at all.
+
+- Gizmo code in `gizmo.c` and `gizmo.h` is hand-written for sokol. Before deleting, look at whether
+anything there belongs in the interaction layer (`cpp/LabCameraInteraction.cpp`) rather than
+being thrown away; if the answer is no, say so in the change so the question is not asked twice.
+
+## Done when
+
+1. `README.md` states that Navigator is obsolete and why, in the voice the rest of the file uses,
+and points at whatever is meant to replace it - or says plainly that nothing has yet.
+
+2. The reason is recorded here too, so the verdict and its cause live in the same place.
+
+## The reason, recorded
+
+`README.md` now reads:
+
+examples/Navigator is obsolete. It is a sokol and Dear ImGui application that links LabCamera, so
+its immediate-mode UI, transform gizmo, and three third-party submodules describe that application
+rather than this library. It is retained only until a camera-first sample replaces it; no such
+sample exists in this tree yet.
+
+The cause, stated so it does not have to be guessed later: Navigator is an *application* that
+happens to link the library. Its subject is a sokol/Dear ImGui shell, a tinygizmo transform gizmo
+and a gamepad-driven free camera, and a reader who copies it learns those things, not what
+LabCamera's mount/optics/sensor model or its interaction controller are for. The dependency load
+is a symptom of that framing, not an independent objection: imgui, sokol and tinygizmo are fetched
+as ssh submodules because the whole application is built inside this repository's example tree.
+
+No replacement exists yet, so the README says that instead of naming a path. `t-samples-orbit-demo`
+is the C++ sample meant to take this place and `t-samples-swiftui-gestures` the Swift one; when the
+first lands, `t-samples-delete-navigator` retires the paragraph and points at it.
+
+The gizmo question from the hazards, answered once: `gizmo.c`/`gizmo.h` are a sokol GPU pipeline and
+shader wrapper that draw triangles produced by tinygizmo (`draw_gizmo` takes a view-projection
+matrix and vertex/index buffers). There is no camera or interaction logic in them to move into
+`cpp/LabCameraInteraction.cpp`; they go with the application.
+
+--- rope t-samples-orbit-demo
+# the library needs a demo whose camera is worth copying, and the best camera in the family already exists in LabGL's tron showcase
+
+## What is being asked for
+
+A new sample - design first, then build - that shows LabCamera the way a person evaluating it
+needs to see it: an orbit camera over a real subject, the interaction controller driving it from a
+pointer, hit testing choosing what the camera orbits, and the two matrices going somewhere
+meaningful. Take the controls from `/Users/domenico/lab/LabGL/showcase/tron_demo.cpp` rather than
+inventing a second camera idiom.
+
+## Why that file
+
+LabGL's own SwiftUI port opens by saying what the tron demo "has the best camera feel in this
+tree, and the reason is that it does not own a camera: it borrows LabCamera's, including
+LabCamera's interaction controller, which knows what an orbit is and keeps the world up"
+(`showcase/swiftui_labfx/Camera.swift:1-6`). A sample whose camera is the one a dependent is
+already using teaches the library; a second invented camera teaches nothing.
+
+The shape to lift, with the line numbers to read first:
+
+- `showcase/tron_demo.cpp:691-706` - `lc_camera`, `lc_camera_set_defaults`, and the orbit target
+picked in scene units.
+
+- `:396-402` - `setupCamera`: `lc_camera_perspective(&cam, aspect)` and
+`lc_mount_gl_view_transform(&cam.mount)` are the whole per-frame cost.
+
+- `:388-394` - `lcMatToFloat16`, the column-vector to column-major conversion that `lc_m44f` needs
+before it reaches a GL matrix stack. LabGL expects column-major; getting this transpose wrong is
+the classic first-hour bug, so a sample that carries the working conversion is worth having.
+
+- The three headers a consumer includes: `LabCamera/LabCamera.h`, `LabCamera/LabCameraInteraction.h`,
+`LabCamera/LabCameraHitTest.h` (`:29-31`).
+
+- `swift/Tests/LabCameraTests.swift` and `swift/LabCamera/LabCamera.swift` for the Swift wrapper
+over the same surface, and note the asymmetry the SwiftUI port recorded: the SwiftPM wrapper
+targets the newer C++ `lc::` classes, while the plain C header is the surface a clang module can
+wrap without C++ interoperability (`showcase/swiftui_labfx/CMakeLists.txt:118-130`). Decide which
+surface the C++ sample speaks and say why in its opening comment.
+
+## Design questions to settle before code
+
+1. **Renderer.** sokol keeps the sample dependency-light but re-creates Navigator's problem one
+level down; a bare OpenGL 3.3 / Metal context through GLFW is more code and fewer dependencies.
+Whatever wins, the sample must not need credentials - that is the whole point of
+`t-samples-fetchcontent`.
+
+2. **Subject.** LabCamera has no geometry. A grid plus a few primitives drawn by the sample is
+enough and keeps the repository free of assets; the hit-test story needs something pickable.
+
+3. **What the sample must show, and in what order it should be read.** Suggested: defaults,
+perspective and view transforms, pointer to arcball, turntable orbit versus arcball, hit test
+retargeting, and the mount going into a real matrix stack.
+
+4. **Where it lives.** `examples/` keeps the convention; a `samples/` directory says the
+submodules are over. Pick one, because `t-samples-delete-navigator` will be the last thing to
+touch the layout.
+
+## Hazards
+
+- The interaction modes are not interchangeable and the difference is invisible until measured.
+LabCamera's arcball reads pointer position as sphere geometry, while
+`lc_i_ModeTurnTableOrbit` reads it as a joystick with a four-unit dead zone. On a small viewport
+the same 100 px drag came out at 36 degrees of yaw through the arcball and 0.3 degrees through
+the turntable mode (`showcase/swiftui_labfx/Camera.swift:202-214`). A sample that picks a mode
+without saying what it is doing will be copied into the wrong context.
+
+- The dead zone is expressed in world units, so a sample whose subject is 0.15 units across and a
+sample whose subject is metres across want different settings. State the subject scale next to the
+interaction setup.
+
+## Done when
+
+1. The demo builds from a clean clone with no ssh identity for github, and is built by a
+configuration someone can name.
+
+2. Its opening comment states which LabCamera surface it uses and why, and what it is for.
+
+3. A pointer drag orbits it, a scroll zooms, and the camera keeps the world up at any pitch.
+
+4. The README example section that Navigator occupies points here.
+
+## What was built, measured
+
+`samples/orbit/` exists: `orbit.cpp` and a `CMakeLists.txt`, configured by
+`-DLABCAMERA_EXAMPLES=ON` and run as `samples/orbit/orbit` from the build tree. The README's
+Navigator paragraph now points at it.
+
+Design decisions, made here rather than left for the reader to reverse-engineer:
+
+- **Where it lives: `samples/`, not `examples/`.** Navigator remains under `examples/` until it is
+deleted; `samples/` says the submodule-era layout is over and is where a camera-first sample
+belongs. The opening comment says so.
+
+- **Surface: the C++ `lc::` classes**, `lc::InteractionController` and `lc::DefaultHitTester`, with
+`lc_camera` as the state of record. That is the surface the LabGL tron showcase uses, and the
+controls here are taken from it: `beginGesture` / `Gesture::begin` / `update` / `end`,
+`setWorldUpConstraint`, `setOrbitCenterConstraint`, `setSpeeds`. The C API is what a Swift clang
+module can wrap without C++ interop; that side belongs to `t-samples-swiftui-gestures`.
+
+- **Renderer: GLFW 3.4 + OpenGL 3.3 core**, GLFW fetched over https at a pinned tag. Not sokol:
+Navigator's sokol/imgui/tinygizmo stack is the cost this arc is removing, and a camera sample does
+not need an immediate-mode UI. The sample carries a small `glfwGetProcAddress` loader so it needs
+no GL loader library, and `toFloat16` is the column-major flattening of `lc_m44f` that OpenGL
+wants.
+
+- **Subject: three 2-unit cubes on a 10-unit grid**, orbit centre on the middle cube, eye about
+15.3 units out. That scale is stated next to the interaction setup because the controller
+normalizes pointer deltas by viewport size and its input buffer is in world units.
+
+- **Hit test: object pick first, library tester second.** A left press casts
+`lc_camera_get_ray_from_pixel` and intersects bounding spheres around the cubes; a hit makes that
+cube the orbit centre. A miss falls back to `lc::DefaultHitTester::test`, so empty space still
+retargets to the ground/view-plane point. The selected cube is tinted.
+
+- **Zoom is the library's Dolly mode**, fed a synthetic 60 px vertical pointer move per scroll
+notch. The sign is inverted on purpose: the dolly moves along the mount's +Z, which points away
+from the subject, so scroll-up would back away without the inversion. The sample clamps the eye
+outside `kMinOrbitDistance = 2.5` because the controller leaves that limit to the host.
+
+Measured on 2026-11-23 with CMake 4.4.3, AppleClang 21, a 1280x800 window:
+
+- A 100 px horizontal drag through `InteractionMode::Orbit` with `orbitSpeed = 2.0` turned the
+camera 8.95 degrees (100 / 1280 * 2 rad), distance to the target unchanged at 15.264, and the
+mount's up vector stayed `(0, 0.359, ...)` rather than flipping.
+
+- One scroll notch with `dollySpeed = 8.0` moved the eye from 15.264 to 14.664 units, i.e. 0.6
+units toward the subject at 800 px height.
+
+- A temporary commit of this tree, cloned with `git clone --recursive` under
+`GIT_SSH_COMMAND=/usr/bin/false`, configures with both options off and populates no `_deps`;
+with `-DLABCAMERA_EXAMPLES=ON` it fetches imgui, sokol, tinygizmo and GLFW over https and builds
+`orbit` and `Navigator`. The `orbit` binary opened a GLFW window and stayed alive until killed
+after two seconds, with no missing-GL-function or shader errors on stderr.
+
+## Bug found in use: points versus framebuffer (2026-11-24)
+
+Reported while playing with the demo: clicking the screen popped the view progressively toward the
+lower right. The cause is a unit mismatch, and it is the exact hazard the SwiftUI sample documents
+from the other side.
+
+GLFW's `glfwGetCursorPos` returns window coordinates, which are points on a Retina display.
+`glfwGetFramebufferSize` returns pixels. The loop was feeding the point-valued cursor into
+`lc_camera_get_ray_from_pixel` and into the gesture with a pixel-valued viewport. Measured on this
+machine: a `1280x800` window has a `2560x1600` framebuffer, scale `2.00x2.00`. A centre click at
+`(640, 400)` was therefore read as the 25% / 25% point of a `2560x1600` viewport; the hit ray
+landed up-left of the pointer, retargeting there pushed the subject down-right, and each click
+compounded the error.
+
+The fix scales the cursor by `framebuffer / window` before it reaches the camera, and scales the
+60-point synthetic scroll notch the same way so the dolly feel does not change between a 1x and a
+2x display. The opening comment now has a "Units" paragraph next to the subject-scale paragraph:
+a pointer position and its viewport must be in the same unit or hit rays land at the wrong place
+and drag deltas are off by the display scale. The SwiftUI sample already multiplied by
+`displayScale`; the C++ sample now does the equivalent with GLFW's two sizes.
+
+Measured after the fix: the sample builds and runs; the scale probe reports
+`window=1280x800 framebuffer=2560x1600 scale=2.00x2.00`; a centre click now maps to the centre of
+the camera viewport.
+
+The 8.95-degree figure in the section above is a 100-point drag on the sample's 1280-point window.
+After the fix the same drag is 200 framebuffer pixels against a 2560-pixel viewport, which is the
+same ratio; the normalized interaction is unchanged, and only the hit ray and the raw delta were
+wrong before.
+
+## Interaction niceties (2026-11-24)
+
+Three additions after using the sample:
+
+- **Retarget is a 500 ms pan, not a snap.** A click sets the new orbit centre immediately but
+leaves the eye where it is; the mount orientation is slerped from the current look-at to the
+look-at that faces the new centre, with smoothstep easing. A drag that starts during the pan lands
+the pan immediately and begins the orbit from the final orientation; a scroll does the same before
+dollying. A click without a drag lets the pan finish. This is a pan and tilt, not a dolly or an
+orbit, and the eye never moves during it.
+
+- **A ring pulse marks the world-space click point.** The pick is now a ray/axis-aligned-box test,
+so the pulse sits on the cube's surface rather than on a bounding sphere. The ring is a 48-segment
+line circle billboarded from the view matrix's rotation rows; it expands from 0.16 to about 1.31
+world units and fades from alpha 1 to 0 over 650 ms. It is drawn last with depth testing off so it
+stays legible when the hit point is on a cube.
+
+- **An off-cube click leaves a gnomon at the effective anchor.** The anchor is LabCamera's default
+hit-tester point (ground plane or camera-facing plane), and the marker is three 0.65-unit axes in
+red, green and blue, depth-tested and unlit, and lifted 0.01 world units above a ground-plane hit so its X/Z axes do not z-fight with the grid. A cube click hides it and tints the cube instead, so
+the marker always says which kind of anchor is in force.
+
+The shader gained `uUnlit` and `uAlpha`; the scene sets `uUnlit = 0, uAlpha = 1`, the gnomon and
+pulse set `uUnlit = 1`, and the pulse blends with `GL_SRC_ALPHA / GL_ONE_MINUS_SRC_ALPHA`. The
+sample builds without warnings. A forced-state self-test (gnomon on, pulse started, pan started at
+startup) ran without crashing; the interactive paths themselves still need a human click to judge.
+
+## Cinematic intro via the tour controller (2026-11-24)
+
+The demo now opens on a scripted `lc::TourController` sequence instead of the static home pose:
+
+1. **High distant long shot** - eye `(24, 28, 36)`, looking at the middle cube; a zero-duration
+first keyframe snaps there and a 1.2 s hold establishes the shot.
+
+2. **Oblique closer shot** - eye `(-11, 5, 15)`, 2.4 s travel with `Ease::InOut`, 0.6 s hold.
+
+3. **Home** - the original `(8, 6, 12)` eye looking at `(0, 1, 0)`, 1.8 s travel; the tour then
+completes.
+
+The zero-duration first keyframe is deliberate: `TourController::start` otherwise begins from the
+camera's current pose, and the demo should open already wide, not travel out from the home pose.
+The keyframe's hold is what keeps the long shot on screen before the move in.
+
+Input still preempts animation: a pointer press or scroll cancels the intro tour, and T replaces it
+with the existing three-cube tour. A `tourShowsCubes` flag keeps the intro from driving the cube
+tint (the intro is about the whole scene), while the T tour still tints its current cube.
+
+Measured: a temporary startup print confirms the first camera position is `(24.0, 28.0, 36.0)`.
+The demo ran through the full ~6 s intro (1.2 + 2.4 + 0.6 + 1.8) without errors. The sample and
+README describe the intro.
+
+--- rope t-samples-swiftui-gestures
+# a SwiftUI sample with gestures driving LabCamera, so the interaction model is legible on the platform where the library is most likely to be used
+
+## What is being asked for
+
+A second sample: SwiftUI views whose gestures drive a LabCamera camera and interaction controller -
+drag to orbit, magnify to dolly, and whatever the hit test needs - with the camera owning the
+projection and view matrices exactly as the C++ sample does. The point is not another renderer, it
+is that a gesture has to reach the same arcball a pointer reaches, so the two samples teach one
+model.
+
+## What already exists, and how far it got
+
+`/Users/domenico/lab/LabGL/showcase/swiftui_labfx` is the working precedent, in the other
+repository:
+
+- `Camera.swift:1-16` - one LabCamera per SwiftUI element rather than one per window, because each
+element has its own aspect and its own subject, and the pair of matrices it writes each frame is
+what the renderer reads.
+
+- `Camera.swift:29-33` - `columnMajor(_ m: lc_m44f)`, the same flattening tron does.
+
+- `Camera.swift:197-236` - a Gestures section with `handle(_ event: LabFXPointer)` driving
+`lc_i_begin_interaction`, `lc_i_PhaseStart` / `Continue` / `Finish`, and a scroll path to `zoom`.
+The measured comparison between the arcball and `lc_i_ModeTurnTableOrbit` is recorded there and
+belongs in this sample's comments too.
+
+- `CMakeLists.txt:118-158` - LabCamera's C header reached from Swift through a generated clang
+module map (`LabCamera.modulemap.in`, `-Xcc -fmodule-map-file=...`), because the SwiftPM target in
+this repository wraps the newer C++ `lc::` classes and the C surface is what Swift can consume
+without C++ interoperability.
+
+What is *not* there: no SwiftUI gesture modifiers. Input arrives as an already-shaped
+`LabFXPointer` event, so the binding from `DragGesture`, `MagnifyGesture` and
+`RotationGesture` - translation, predicted end translation, scale, velocity - into
+`lc_i_begin_interaction` and the phase enum is the gap this sample exists to close.
+
+## Design questions to settle before code
+
+1. **Delivery.** A SwiftPM executable in this repository (`Package.swift` already vends
+`LabCameraCxx` from `cpp/` and lists macOS 10.15, iOS 13, tvOS 13, visionOS 1) versus a CMake
+target like the LabGL one with a generated module map. SwiftPM is the answer for a sample a
+Swift person clones and runs; the module-map route is the answer if the sample has to draw with
+LabGL. Decide, because it decides where the sample lives.
+
+2. **Metal or LabGL.** A SwiftUI sample can draw through a `MTKView`, which keeps it
+dependency-free and honest about being a LabCamera sample, or through LabGL, which keeps the
+matrices and the labfx uniforms coherent with the C++ sample at the cost of a second repository
+in the build.
+
+3. **Which gestures, and what each one does.** Suggested minimum: drag to orbit, magnify to dolly,
+double tap to retarget the orbit centre through a hit test, and a two-finger drag to pan the
+mount. Write down which of these the interaction API has a mode for, and which the sample has to
+compose itself - a sample that quietly invents a pan is not teaching the library.
+
+4. **Predicted end values.** SwiftUI hands a gesture's predicted end location; a camera that snaps
+to it feels wrong and one that ignores it feels laggy. Decide once, in this sample, and record
+the reason.
+
+## Hazards
+
+- The dead-zone problem repeats here in points rather than pixels. The existing notes record a
+100 px drag reading 36 degrees through the arcball and 0.3 degrees through turntable orbit on a
+170 point element with a 0.15 unit subject (`Camera.swift:202-214`). SwiftUI sizes views in
+points and hands back point-valued translations; the sample has to convert to backing pixels
+before LabCamera sees them, and say that it does.
+
+- `lc_i_begin_interaction` wants the viewport size. In SwiftUI that is the element's own size in
+pixels, which is not the window's - one of the reasons the existing port insists on one camera
+per element.
+
+- Do not copy `LabFXPointer` and its AppKit plumbing out of LabGL; that type belongs to a renderer
+integration. This sample should show the API needing a position, a phase and a viewport, and
+nothing else.
+
+## Done when
+
+1. A person can run the sample from a clone with no credentials and orbit a subject with a trackpad
+drag, zoom with a magnify, and retarget with a tap.
+
+2. The gesture-to-interaction mapping is written in the source, with the numbers that justified it.
+
+3. The camera code and the C++ sample agree on which LabCamera surface they speak, and say so in
+the same words.
+
+## What was built, measured
+
+`samples/swiftui/` is a nested SwiftPM package with an executable product `orbit-swiftui`. It
+depends on the repository through `.package(name: "LabCamera", path: "../..")` and runs with
+`cd samples/swiftui && swift run`. It renders through MetalKit with the shader source embedded in
+`MetalRenderer.swift`, so a clone needs no resources, no network and no credentials. The nested
+package is macOS 14 because `MagnifyGesture` is macOS 14; the root package's platforms are
+untouched.
+
+Design decisions:
+
+- **Delivery: SwiftPM, not a CMake target.** The task's criterion is that a Swift person can clone
+and run the sample; `swift run` is that path, and the sample does not need LabGL or a generated
+module map. A CMake target remains the route for a sample that has to draw with LabGL, which this
+one does not.
+
+- **Renderer: Metal through `MTKView`, not LabGL.** The sample is about the camera, not a second
+renderer integration. `MetalRenderer` consumes LabCamera's projection and view matrices directly.
+The one renderer-specific conversion is Metal's z-in-0...1 clip range: `metalProjection` multiplies
+LabCamera's OpenGL-shaped projection by a depth-remap matrix, with the reason written at the call.
+
+- **Surface: the C API (`lc_i_*`, `lc_camera_*`), not the C++ `lc::` classes.** The C++ sample
+speaks `lc::InteractionController` because it is C++; this sample speaks the plain C header because
+Swift can consume it without C++ interoperability, and because `beginGesture` returns
+`std::unique_ptr<Gesture>`, which Swift cannot hold. Both opening comments now carry the same
+sentence: "The camera recipe is the same: world-up constraint, orbit-centre constraint,
+begin / update / end." The C++ sample's comment cross-references this side.
+
+- **Gestures.** Drag uses `lc_i_begin_interaction` then `lc_i_ttl_interaction` in
+`lc_i_ModeArcball` with the Start / Continue / Finish phases, matching the LabGL port's working
+precedent. Pinch scales the distance to the target proportionally (bounded 2.5...40 world units)
+because the C dolly treats a pixel as a world unit and a pinch has no pixel delta. A click that
+travels under 3 points is treated as a tap: it picks a cube with `lc_camera_get_ray_from_pixel` and
+falls back to `lc_camera_hit_test` on the ground plane. There is no two-finger pan; the C API's
+PanTilt mode takes a joystick delta, SwiftUI surfaces a two-finger drag as scroll, and the sample
+does not compose a pan it cannot teach.
+
+- **Points to pixels.** SwiftUI hands gesture locations and view sizes in points; LabCamera speaks
+device pixels. `ContentView` multiplies both by `displayScale` before they reach the camera. For
+the arcball the factor cancels because pointer and viewport are both scaled, but the API's units
+are explicit rather than assumed.
+
+- **Predicted end values are ignored.** The arcball is geometric, not velocity-like; following
+`predictedEndLocation` would jump the camera ahead of the finger and snap back when the real
+endpoint arrived. The sample follows the actual location and says so in `OrbitCamera.swift`.
+
+- **Tap arbitration.** The first version used a separate `SpatialTapGesture` alongside
+`DragGesture(minimumDistance: 0)`; a zero-distance drag wins that arbitration on macOS and can eat
+the tap. The tap is now the drag's own `.onEnded` with a 3-point travel threshold, so there is one
+recognizer and no race.
+
+## Measured on 2026-11-24
+
+- A temporary commit of this tree, cloned with `git clone --recursive` under
+`GIT_SSH_COMMAND=/usr/bin/false` into a directory whose name is not `LabCamera`, builds the sample
+with `swift build` and launches it. This caught a real portability bug: `.package(path:)` derives
+the package identity from the checkout directory, so the manifest names the dependency explicitly
+as `.package(name: "LabCamera", path: "../..")`.
+
+- The app runs under `MTL_DEBUG_LAYER=1 MTL_SHADER_VALIDATION=1` with no validation errors on
+stderr; the shader compiles, the pipeline and depth state are created, and the draw path runs.
+
+- A temporary harness compiled against the same `OrbitCamera.swift` measured the camera path: a
+100 px drag on a 1600x1200 viewport through `lc_i_ModeArcball` turned the camera 10.14 degrees and
+left the distance to the orbit centre at 15.264, unchanged; `zoom(by: 1.1)` moved the distance from
+15.264 to 13.877, which is 15.264 / 1.1; and projecting the cube at (3, 1, 0) and retargeting at
+that pixel set the orbit centre to (3.00, 1.00, 0.00) and selected cube 2.
+
+### The LabGL comparison
+
+The LabGL comparison the task asked to carry over is in the source: the same 100 px drag read 36
+degrees through the arcball and 0.3 degrees through `lc_i_ModeTurnTableOrbit` on a 170-point
+element with a 0.15-unit subject, which is why this sample uses the arcball and states its subject
+scale.
+
+--- rope t-samples-umbrella
+# the samples arc ends here: the order the five pieces go in, the one decision that reorders them, and the measurement that closes the graph
+
+## What this task is for
+
+The five tasks under `samples` have a real order, one hard dependency each way, and one judgement
+that changes the shape of the whole arc. This node holds that, gets updated as the work moves, and
+is the task that closes when the arc is verifiably over rather than when the last commit happened.
+
+## The order
+
+1. `t-samples-navigator-obsolete` - one README edit and one sentence of reason. It is first because
+it is the only task in the arc that cannot break a build, and because the reason is cheapest to
+capture while somebody still remembers it.
+
+2. `t-samples-fetchcontent` - dependencies fetched at pinned tags, `.gitmodules` gone, the
+consumer-without-credentials case provably working.
+
+3. `t-samples-orbit-demo` - the C++ sample, on the fetched dependency mechanism it will inherit.
+
+4. `t-samples-swiftui-gestures` - the Swift sample, reusing the camera recipe step 3 settled.
+
+5. `t-samples-delete-navigator` - last, because it is the only irreversible one and because it is
+worth a diff that shows a replacement rather than a hole.
+
+Steps 3 and 4 are the only pair with a choice in them. They are ordered here so both samples speak
+one camera recipe and the second one does not have to argue the model again; if the Swift work
+starts before the C++ one, say so here and reverse them rather than letting the two drift.
+
+## The decision that reorders the arc
+
+Navigator is the only consumer of imgui, sokol and tinygizmo. If it goes early, the
+`t-samples-fetchcontent` task shrinks to a single question - what does `LabCameraImGui` link
+against once its default include path at `CMakeLists.txt:12` disappears - and the imgui, sokol and
+tinygizmo fetch declarations are never written at all. If it goes last, all three get fetched,
+built and then deleted inside one arc.
+
+**Decide this before step 2 and write the answer here.** The two orders are:
+
+- *Fetch, then replace, then delete* - the tree always builds, the work is incremental, and part of
+the fetching work is thrown away.
+
+- *Decide imgui, replace, then delete Navigator with its submodules* - less machinery built, one
+more question answered up front, and a window in which Navigator builds against something that is
+moving.
+
+The recommendation is the second one, since `LabCameraImGui` is the only thing that survives
+Navigator and it is a smaller question than three fetch declarations. If that is the choice,
+`t-samples-fetchcontent` should be re-scoped at that moment rather than executed as written, and
+this task is where the re-scope gets recorded.
+
+## Hard edges, as opposed to preference
+
+Two ordering edges exist, both on the irreversible task:
+
+- `t-samples-delete-navigator` is blocked by `t-samples-orbit-demo`: the repository must not spend a
+release with no example at all.
+
+- `t-samples-delete-navigator` is blocked by `t-samples-navigator-obsolete`: the deletion should
+carry the reason that was written down first.
+
+This task is blocked by all five of them, which is not an ordering edge but a gate: it is the
+terminus, so it cannot read done while any piece of the arc is open.
+
+Everything else is preference, carried by the order above rather than by a triple. The two samples
+do not block each other, `t-samples-fetchcontent` does not block the README, and if the work wants
+to run the samples in the other order the only thing that has to change is step 4 of this list.
+
+## Done when
+
+1. A clean `git clone --recursive` of the repository succeeds on a machine with no github ssh
+identity, and `.gitmodules` does not exist. This is the symptom that started the arc; it was
+reproduced on a dependent that builds neither the examples nor the ImGui binding.
+
+2. Both option combinations - `LABCAMERA_IMGUI` and `LABCAMERA_EXAMPLES` each ON and OFF as the
+final shape requires - configure and build from that clean clone.
+
+3. Each surviving sample runs: the C++ one orbits a subject under a pointer, the Swift one answers
+a trackpad drag and a magnify.
+
+4. `README.md` describes exactly the samples that exist, including the sentence about Navigator
+being obsolete and what replaced it.
+
+5. Every task under `samples` is closed with its numbers filled in - the arc has quoted cost and
+behaviour, not intentions.
+
+## The re-scope, decided (2026-11-23)
+
+The arc took the *fetch, then replace, then delete* order, not the shorter one recommended above,
+and the reason is the gate on step 5 rather than a preference for machinery. `t-samples-delete-navigator`
+is blocked by `t-samples-orbit-demo` because the repository must not spend a release with no
+example, so Navigator cannot go early: deleting it first would leave a window with nothing to run
+and would make the deletion a hole rather than a replacement. Given that, the fetch declarations
+have to exist for as long as Navigator exists.
+
+What makes the extra machinery cheap is that population is lazy. `FetchContent_Declare` for sokol
+and tinygizmo lives in `examples/Navigator/CMakeLists.txt`, which is only reached with
+`LABCAMERA_EXAMPLES=ON`; imgui is declared inside `if (LABCAMERA_IMGUI OR LABCAMERA_EXAMPLES)` in
+the root. A consumer with both options off populates nothing, which was the actual symptom, so the
+recommended re-scope ("decide imgui, then delete") was not needed to fix it.
+
+The one durable piece is imgui: the root now owns the `imgui` target (or defers to a host-defined
+one), and `LabCameraImGui` no longer reaches into `examples/Navigator/third`. When Navigator is
+deleted, its sokol and tinygizmo declarations go with it; the imgui declaration stays, because it
+serves a library product rather than the example.
+
+Reordering the samples stays open as described above: `t-samples-orbit-demo` and
+`t-samples-swiftui-gestures` do not block each other, and if the Swift work starts first this
+section records the reversal rather than assuming the list above is sacred.
+
+Measured: clone with `GIT_SSH_COMMAND=/usr/bin/false`, options off, no `_deps`; options on,
+Navigator builds. Details live in `t-samples-fetchcontent` under "What was done, measured".
+
+## Progress, 2026-11-23
+
+Steps 1, 2 and 3 of the order are closed: the Navigator verdict and its reason are written,
+dependencies are fetched lazily at pinned revisions with `.gitmodules` gone, and `samples/orbit`
+is the C++ sample. Steps 4 (`t-samples-swiftui-gestures`) and 5
+(`t-samples-delete-navigator`) are open; the deletion is now unblocked by its two hard edges and
+is the next irreversible move.
+
+The sample settled the layout question in favour of `samples/`: `examples/Navigator` remains only
+until step 5, and `samples/orbit` is where camera-first samples live. It speaks the C++
+`lc::InteractionController` / `lc::DefaultHitTester` surface and renders through GLFW 3.4 plus
+OpenGL 3.3 core, with the subject scale and interaction numbers recorded in its opening comment.
+The measured camera behaviour is in `t-samples-orbit-demo` under "What was built, measured".
+
+When step 5 lands, `LABCAMERA_EXAMPLES` should stop building `LabCameraImGui`: the orbit sample
+does not use the panel, so the library target should depend on `LABCAMERA_IMGUI` alone. The
+sokol and tinygizmo fetch declarations go with Navigator; the imgui declaration stays with the
+binding.
+
+## Step 5 landed before step 4 (2026-11-24)
+
+`t-samples-delete-navigator` is closed before `t-samples-swiftui-gestures`. This reverses the
+preference recorded above, and the reason is recorded rather than left implicit: the hard edge on
+the deletion was the existence of a replacement, not the existence of the Swift sample, and
+`samples/orbit` is that replacement. The goal of the arc was to remove the submodule-era example;
+waiting for a second sample would have kept sokol and tinygizmo in the fetch path for no
+additional safety. The remaining step is the SwiftUI sample, and nothing about it depends on
+Navigator being present.
+
+The deletion also removed the last reason for the root CMake project to be called `Navigator`;
+it is now `project(LabCamera VERSION 0.3.0 ...)`, which fixes the installed package version file
+(previously `PACKAGE_VERSION "."`). `LABCAMERA_EXAMPLES` now builds only `samples/orbit` and
+fetches only GLFW; `LABCAMERA_IMGUI` alone controls the Dear ImGui binding and its imgui fetch.
+Gamepad input did not survive: `sokol_gamepad.h` was a sokol/AppKit adapter, and the note in
+`t-samples-delete-navigator` says a future gamepad path should feed the same interaction modes.
+
+With step 4 open, the arc's gate is now a single task: a SwiftUI sample whose gestures reach the
+same camera recipe as `samples/orbit`.
+
+## The arc is closed (2026-11-24)
+
+All five tasks under `samples` are done, and the terminus conditions are met:
+
+1. A temporary commit of this tree clones with `git clone --recursive` under
+`GIT_SSH_COMMAND=/usr/bin/false`; there is no `.gitmodules` and no gitlink entry. The same clone
+configures and builds with both options off, with `LABCAMERA_IMGUI=ON`, and with
+`LABCAMERA_EXAMPLES=ON`.
+
+2. The option matrix is measured: off builds only `LabCamera`; `LABCAMERA_IMGUI=ON` fetches imgui
+v1.77, builds and installs `LabCameraImGui`, and the package version file now reports `0.3`
+instead of the old `"."`; `LABCAMERA_EXAMPLES=ON` fetches only GLFW and builds `samples/orbit`.
+
+3. Both surviving samples run. The C++ `samples/orbit` binary opens a GLFW window and stays alive
+with no GL or shader errors. The Swift `samples/swiftui` executable builds from a clone whose
+directory is not named `LabCamera`, launches, and runs under `MTL_DEBUG_LAYER=1 MTL_SHADER_VALIDATION=1` with no validation errors. Their camera paths were measured headlessly:
+the C++ sample's 100 px drag at 1280 px is 8.95 degrees of yaw at constant distance, and its scroll
+notch moves 0.6 units; the Swift sample's 100 px drag at 1600 px is 10.14 degrees at constant
+distance, `zoom(1.1)` is 15.264 -> 13.877, and a projected cube at (3, 1, 0) retargets to
+(3.00, 1.00, 0.00). Actual trackpad event delivery was not automatable in this environment; the
+gesture wiring is the LabGL port's working arcball sequence and the camera it drives is measured.
+
+4. `README.md` describes exactly the two samples that exist, how to build/run each, and the lazy
+fetch behaviour. This node's original wording asked for the Navigator-obsolete sentence to remain;
+`t-samples-delete-navigator` asked for the stricter rule - describe the samples that exist and no
+others - and the stricter rule won. The obsolete paragraph was retired with the directory it
+described, and the replacement pointer lives in the `samples/orbit` paragraph.
+
+5. Every task under `samples` is closed with its measurements in its rope: the Navigator verdict,
+the lazy FetchContent conversion, the C++ sample, the SwiftUI sample, and the deletion (including
+the project rename that fixed the package version).
+
+The decision recorded before step 2, the re-scope after step 2, and the step-5-before-step-4
+reversal are all in this rope above. The arc is over; the tree has two samples and no submodules.
